@@ -46,3 +46,18 @@
 
 - `assets/images/profile/hieu-profile-portrait.jpg`, `assets/images/profile/hieu-profile-square.jpg`, and `assets/images/profile/hieu-profile-avatar.jpg` were generated from the profile photo supplied by Hieu Hoang in the Codex session.
 - `assets/images/profile/hieu-ford-lounge.webp` and `assets/images/profile/hieu-outdoor-jacket.webp` were optimized from additional personal photos supplied by Hieu Hoang in the Codex session.
+
+## Version 3 (2026-12-21)
+
+The July 2026 files listed above now live in `archive/site-v1-2026-07/` (local only). The new site uses:
+
+- `assets/images/portfolio/msat-pcb.webp`, `msat-team.webp`, `msat-structure.webp`, `msat-thruster.webp`: WebP copies of
+  the M-SAT and Missouri S&T News photographs credited above (circuit board and team photographs by Joseph Nguyen).
+- `assets/images/portfolio/cold-plate-viewer.webp`: WebP copy of the Master Baseline Viewer screenshot above.
+- `assets/images/portfolio/slm-checker.webp`: screenshot of the SLM Printability Checker (Vinnotek, built by Hieu
+  Hoang and his manager) analysing its own sample part `samples/test_dfam_part.step`, taken locally on 2026-12-21.
+- `assets/images/portfolio/hieu-outdoor-jacket.webp`, `hieu-portrait.webp`: personal photos supplied by Hieu Hoang.
+- `assets/kit/icons/*.svg`: tool logos from the SVG Logos set (CC0); product names and logos are trademarks of their owners.
+- Facts: the AI automation project files in `C:\Vinnotek\2. Projects\01 Active Projects\AI automation\`, the
+  `Odoo connector` README, the NikonSLM Tool handover notes, the cold plate project notes, and the public M-SAT pages above.
+- Design system: the tasteskill 2.5 kit (layout, motion, the pinned-chapters moment and the diagram card).

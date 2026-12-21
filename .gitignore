@@ -2,3 +2,6 @@
 private/
 _preview.html
 artifacts/
+
+# Old site versions, V2 concept and old resumes, kept locally only
+archive/

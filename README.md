@@ -1,46 +1,44 @@
-# Hieu Hoang Portfolio Webapp
+# Hieu Hoang Portfolio
 
-Static, no-build portfolio webapp with vendored Three.js, Phosphor icons, and local webfonts, live at **<https://hieuhoang1910.github.io/>**.
-
-Built from personal portfolio notes, local Vinnotek project summaries and reports, a Cold Plate Master Baseline Viewer screenshot, and public GitHub profile/repository pages for `hieuhoang1910`.
+Static, no-build portfolio, live at **<https://hieuhoang1910.github.io/>**. Version 3 (December 2026): an AI-engineer
+portfolio covering ATLAS, the SLM checker, the agents and MCP servers, NASA's M3 CubeSat and the M-SAT thrusters, and
+the cold plate viewer. The July 2026 site is kept locally in `archive/site-v1-2026-07/` (its own README is there).
 
 ## Live pages and QR codes
 
 - Portfolio: <https://hieuhoang1910.github.io/>
 - Digital business card: <https://hieuhoang1910.github.io/card.html>
-- Resume PDF: [https://hieuhoang1910.github.io/downloads/Hieu_Hoang_Resume.pdf](https://hieuhoang1910.github.io/downloads/Hieu_Hoang_Resume.pdf)
-- `assets/qr/qr-portfolio.png` / `.svg` - QR codes pointing to the portfolio homepage
-- `assets/qr/qr-card.png` / `.svg` - QR codes pointing to the business card page (kept for later; not currently displayed)
-- `assets/share/hieu-card.png` - shareable 1200x630 card image (also the Open Graph link preview)
-- `assets/share/hieu-card-vertical.png` - shareable 1080x1920 phone-size card image
+- Resume page: <https://hieuhoang1910.github.io/resume.html>
+- Resume PDF: <https://hieuhoang1910.github.io/downloads/Hieu_Hoang_Resume.pdf>
+- `assets/qr/` - QR codes for the homepage and the card page (high error correction; the SVGs scale for print)
+- `assets/share/` - share images: `hieu-card.png` (1200x630), `hieu-card-vertical.png` (1080x1920),
+  `portfolio-share.jpg` (the homepage's link preview)
 
-The QR shown on both share images and on the card page currently points to the portfolio homepage.
+The URLs of `index.html`, `card.html` and `resume.html` must stay stable: the QR codes point to them.
 
-All QR codes use high error correction; the SVGs scale cleanly for print.
-
-To update the site, edit files and push to `main`; GitHub Pages redeploys automatically in about a minute.
+To update the site, edit files and push to `main`; GitHub Pages redeploys in about a minute.
 
 ## Folder structure
 
 ```text
-index.html, card.html, resume.html   entry pages (URLs must stay stable - QR codes target them)
-favicon.svg                          shared favicon
-assets/css/                          styles.css (site), resume.css, card.css
-assets/js/                           app.js (data and UI), atlas3d.js (Three.js project atlas)
-assets/vendor/                       vendored Three.js and Phosphor icon runtime files
-assets/fonts/                        local Inter and Barlow Condensed webfonts
-assets/images/profile/               profile photos
-assets/images/projects/              project and M-SAT photos
-assets/qr/                           QR code files
-assets/share/                        shareable card images
-downloads/                           Hieu_Hoang_Resume.pdf, Hieu_Hoang.vcf, resume.md
-tools/                               card-image sources for regenerating share images
-private/                             (gitignored) personal source material, old resume
+index.html, card.html, resume.html   live pages (stable URLs)
+favicon.svg                          shared favicon (arc mark)
+assets/kit/                          design system for index.html: system.css/js, motion, layout,
+                                     cards, the pinned-chapters moment, the diagram, tool icons
+assets/images/portfolio/             photos and screenshots used by index.html (with 600/720 px phone copies)
+assets/images/profile/               hieu-profile-avatar.jpg (card page and share images)
+assets/css/card.css                  business card styles
+assets/qr/, assets/share/            QR codes and share images
+downloads/                           Hieu_Hoang_Resume.pdf, Hieu_Hoang.vcf
+tools/                               sources for regenerating the share images
+hieu/, huyen/, huyen-preview/, us/   separate preview pages added on 2026-07-19 (not part of the main site)
+archive/                             (gitignored, local only) July site, V2 concept, old resumes
+private/                             (gitignored, local only) personal source material
 ```
 
 ## Open locally
 
-No build step is required. Serve the folder over HTTP because the Three.js atlas uses an ES module:
+No build step. Serve the folder over HTTP, because the page loads ES modules (any free port except 8742):
 
 ```text
 python -m http.server 4173
@@ -50,7 +48,7 @@ Then open `http://127.0.0.1:4173/`.
 
 ## Regenerating generated files
 
-Resume PDF (after editing `resume.html`):
+Resume PDF (after editing `resume.html`, which is the single resume source):
 
 ```text
 msedge --headless --disable-gpu --no-pdf-header-footer --print-to-pdf="downloads/Hieu_Hoang_Resume.pdf" "file:///C:/Vinnotek/portfolio/resume.html"
@@ -63,20 +61,12 @@ msedge --headless --disable-gpu --hide-scrollbars --force-device-scale-factor=1 
 msedge --headless --disable-gpu --hide-scrollbars --force-device-scale-factor=1 --window-size=1080,1920 --screenshot="assets/share/hieu-card-vertical.png" "file:///C:/Vinnotek/portfolio/tools/card-image-vertical.html"
 ```
 
-QR codes were generated with Python `segno` (error level H) for `https://hieuhoang1910.github.io/` and `https://hieuhoang1910.github.io/card.html`.
+QR codes were generated with Python `segno` (error level H) for `https://hieuhoang1910.github.io/` and
+`https://hieuhoang1910.github.io/card.html`.
 
-## Remaining content checks
+## Content rules
 
-- Confirm whether GPA should remain public (currently shown in resume files).
-- Review Vinnotek/customer project wording periodically for confidentiality.
-- Replace representative images with approved project screenshots, CAD renders, plots, or report figures when available.
-
-## Files
-
-- `index.html` - portfolio page structure and content containers
-- `card.html` - digital business card (QR landing target, vCard save, share, image downloads)
-- `resume.html` - printable resume page (source for the PDF)
-- `downloads/resume.md` - ATS-friendly Markdown resume
-- `downloads/Hieu_Hoang_Resume.pdf` - generated two-page resume PDF
-- `downloads/Hieu_Hoang.vcf` - vCard saved by the card's Save contact button
-- `SOURCES.md` - source and image-credit notes
+- No internal figures from Vinnotek reports (evaluation results, counts) on the site or the resume.
+- Company screenshots: general views only, approved by Hieu on 2026-12-21.
+- The drone frame project is left out of the portfolio.
+- Sources and image credits: `SOURCES.md`.

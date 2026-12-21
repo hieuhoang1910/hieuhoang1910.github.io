@@ -1,179 +1,137 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Hieu Hoang Resume</title>
-    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="assets/css/resume.css" />
-  </head>
-  <body>
-    <main class="resume-page">
-      <header class="resume-header">
-        <div>
-          <h1>Hieu Hoang</h1>
-          <p>Application Engineer at Vinnotek | Aerospace Engineer - Propulsion, Thermal-Fluid Analysis, Spacecraft Systems, Engineering Automation</p>
-        </div>
-        <div class="contact-block">
-          <a href="tel:+84865508438">+84 86 550 8438</a>
-          <a href="mailto:hieuhoang1910@outlook.com">hieuhoang1910@outlook.com</a>
-          <a href="https://hieuhoang1910.github.io/">hieuhoang1910.github.io</a>
-          <a href="https://github.com/hieuhoang1910">github.com/hieuhoang1910</a>
-          <a href="https://www.linkedin.com/in/hieu-hoang-8b195224a/">linkedin.com/in/hieu-hoang-8b195224a</a>
-        </div>
-      </header>
+<head>
+<meta charset="utf-8">
+<title>Hieu Hoang - AI Engineer Resume</title>
+<meta name="author" content="Hieu Hoang">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+  @page { size: Letter; margin: 0.55in 0.6in; }
+  * { box-sizing: border-box; }
+  body { font-family: Arial, Helvetica, sans-serif; font-size: 10pt; line-height: 1.32; color: #111; margin: 0; }
+  h1 { font-size: 20pt; margin: 0 0 2px; text-align: center; letter-spacing: 0.3px; }
+  .headline { text-align: center; font-size: 10.5pt; font-weight: bold; margin: 0 0 3px; }
+  .contact { text-align: center; font-size: 9.5pt; margin: 0 0 6px; }
+  h2 { font-size: 10.5pt; text-transform: uppercase; letter-spacing: 0.6px; border-bottom: 1px solid #333;
+       margin: 10px 0 4px; padding-bottom: 1px; break-after: avoid; }
+  p { margin: 0 0 4px; }
+  .role { margin: 6px 0 1px; font-weight: bold; break-after: avoid; }
+  .meta { margin: 0 0 2px; font-style: italic; break-after: avoid; }
+  ul { margin: 1px 0 4px; padding-left: 16px; }
+  li { margin: 0 0 2px; }
+  .proj { margin: 0 0 3px; }
+  .skills p { margin: 0 0 2px; }
+  .page-break { break-before: page; }
+</style>
+</head>
+<body>
 
-      <section>
-        <h2>Summary</h2>
-        <p>
-          Aerospace engineer (B.S., Missouri University of Science and Technology, May 2025) currently working as an
-          Application Engineer at Vinnotek across copper-AM thermal design, additive manufacturing screening, and
-          AI-assisted engineering automation. University experience includes the NASA-backed M3 (Multi-Mode Mission)
-          CubeSat, launched on a SpaceX Falcon 9 in March 2024 under the CubeSat Launch Initiative, and leading a
-          CubeSat-class resistojet propulsion upgrade effort. Strong base in thermal-fluid modeling, compressible flow, experimental
-          data reduction, Python/MATLAB/C++ engineering computation, CAD, and technical documentation from model
-          derivation through test planning.
-        </p>
-      </section>
+<h1>Hieu Hoang</h1>
+<p class="headline">AI Engineer | LLM Applications | Agentic Workflows | MCP Tool Integration</p>
+<p class="contact">Ho Chi Minh City, Vietnam | +84 86 550 8438 | hieuhoang1910@outlook.com<br>
+linkedin.com/in/hieu-hoang-8b195224a | github.com/hieuhoang1910 | hieuhoang1910.github.io</p>
 
-      <section class="two-col">
-        <div>
-          <h2>Education</h2>
-          <article>
-            <h3>Missouri University of Science and Technology</h3>
-            <p class="meta">B.S. Aerospace Engineering, May 2025 | GPA: 3.15/4.00</p>
-            <p>Relevant coursework: heat transfer, thermodynamics, thermal-fluid mechanics, propulsion systems, aerodynamics, aerospace structures, orbital mechanics, compressible flow, gas dynamics, vehicle efficiency, optimization, experimental methods, CAD/CAE, engineering computation.</p>
-          </article>
-          <article>
-            <h3>John Wood Community College</h3>
-            <p class="meta">A.S. Engineering, 2021 | Co-founder, Engineering Club</p>
-          </article>
-        </div>
-        <div>
-          <h2>Core Strengths</h2>
-          <ul class="compact">
-            <li>Propulsion and spacecraft systems</li>
-            <li>NASA CubeSat subsystem development</li>
-            <li>Thermal-fluid modeling and test planning</li>
-            <li>Python/MATLAB engineering computation</li>
-            <li>Experimental data reduction</li>
-            <li>CAD/CAE and technical documentation</li>
-            <li>AI-assisted engineering automation</li>
-          </ul>
-        </div>
-      </section>
+<h2>Summary</h2>
+<p>AI engineer with a B.S. in Aerospace Engineering who builds production LLM systems for real business workflows.
+Owns ATLAS, a local LLM lead-intelligence pipeline (Qwen3-14B on Ollama) with a FastAPI review app, blind
+human evaluation, and per-run provenance, used by the sales team to review AI-scored leads. Builds agentic research workflows
+with Claude Code sub-agents and code-verified citations, and Model Context Protocol (MCP) servers that connect AI
+agents to an ERP system and to an engineering analysis tool. Strong in Python, TypeScript/Node.js, evaluation
+design, and human-in-the-loop guardrails, with an engineering background in thermal-fluid modeling, C++ embedded
+systems, and experimental data analysis.</p>
 
-      <section>
-        <h2>Experience and Leadership</h2>
-        <article>
-          <div class="role-line">
-            <h3>Vinnotek - Application Engineer</h3>
-            <span>2026 - Present</span>
-          </div>
-          <ul>
-            <li>Built the Cold Plate Master Baseline Viewer workflow for copper-AM GPU cold-plate design, connecting validated Python solvers to an internal React/TypeScript review interface with 3D geometry viewing, candidate comparison, KPI stackups, optimizer, report export, and manufacturability status.</li>
-            <li>Documented the reusable master baseline framework for wavy fins, straight fins, pin fins, TPMS/gyroid, lattice, and hybrid core studies while separating geometry-ranking metrics from full junction-to-coolant claim logic.</li>
-            <li>Added coverage-ratio checks, sensitivity cases, CSV/JSON/Markdown reporting, and validation gates for supplier coupon testing, CFD/CHT, roughness, open-channel area, and 575 W thermal margin review.</li>
-            <li>Designed a local AI pre-sales automation workflow using Ollama/qwen3:14b, n8n, PowerShell, JSON pipelines, and Excel scoring contracts to rank industrial AM prospects with human review before CRM handoff.</li>
-            <li>Created engineering briefs for adaptive FDM and continuous-fiber drone-frame development, including design variables, manufacturability constraints, test methods, and intern work packages.</li>
-          </ul>
-        </article>
+<h2>Technical Skills</h2>
+<div class="skills">
+<p><b>LLM and Agents:</b> LLM application development, local inference (Ollama, Qwen3-14B), prompt and rubric design,
+structured JSON output, LLM evaluation (blind holdout, human labels, calibration), human-in-the-loop review,
+agentic workflows, Claude Code (sub-agents, skills), OpenAI Codex, Model Context Protocol (MCP) servers,
+web search APIs (Brave Search), grounding and citation checks, entity resolution and deduplication.</p>
+<p><b>Programming:</b> Python, TypeScript, JavaScript (Node.js), PowerShell, SQL (SQLite), C++, C, MATLAB.</p>
+<p><b>Backend, Web and Data:</b> FastAPI, Uvicorn, REST APIs, SQLite, httpx, React, Three.js, HTML/CSS, Cloudflare
+Workers, Durable Objects, WebSockets, JSON data pipelines, Excel reporting, NumPy, pandas, Matplotlib.</p>
+<p><b>Engineering Practice:</b> Git, GitHub (branches, pull requests), uv, pytest, data provenance and versioning,
+automated backups, CLI tooling, headless browser automation, technical documentation.</p>
+<p><b>Domain:</b> additive manufacturing (metal LPBF, polymer FFF), DfAM, Materialise Magics and Mimics,
+thermal-fluid analysis, SolidWorks, AutoCAD, Fusion 360.</p>
+</div>
 
-        <article>
-          <div class="role-line">
-            <h3>Missouri S&T Satellite Research Team (M-SAT) - Mechanical Integration, C&DH, and Propulsion Member; Propulsion Research Team Five Lead</h3>
-            <span>Aug. 2023 - May 2025</span>
-          </div>
-          <ul>
-            <li>Supported the NASA-backed M3 (Multi-Mode Mission) 3U CubeSat, launched on a SpaceX Falcon 9 in March 2024 under NASA's CubeSat Launch Initiative (CSLI), flight-testing an experimental multi-mode thruster.</li>
-            <li>Programmed and tested flight computer and EPS boards in C++ for system verification and telemetry.</li>
-            <li>Integrated radio hardware with the Iridium satellite network to enable bidirectional communication.</li>
-            <li>Led cleanroom assembly of wire harnesses and subsystems, meeting launch-readiness standards.</li>
-            <li>Performed unit testing of cold-gas thrusters in vacuum using Arduino-controlled solenoids.</li>
-            <li>Led the Spring 2025 Team Five propulsion research effort to upgrade the CubeSat-class R134a cold-gas thruster setup into a warm-gas resistojet concept.</li>
-            <li>Developed gas-side heating, internal convection, cylindrical conduction, and nichrome heater-wire sizing calculations, estimating approximately 35.64 W of heating power and a required inner wall temperature near 380-385 deg C.</li>
-            <li>Analyzed prior vacuum-chamber cold-gas thrust data and identified likely non-linear scaling causes including distributor pressure drop, flow starvation, turbulence, and pressure recovery limits.</li>
-            <li>Collaborated with thermal, mechanical, and software teams to ensure subsystem compatibility.</li>
-          </ul>
-        </article>
+<h2>Professional Experience</h2>
 
-        <article>
-          <div class="role-line">
-            <h3>CR Metals Inc. - CNC Laser Technician</h3>
-            <span>June 2021 - June 2022</span>
-          </div>
-          <ul>
-            <li>Interpreted engineering drawings and AutoCAD layouts for manufacturing custom metal parts.</li>
-            <li>Operated Amada CNC laser machines to fabricate ductwork and bracket assemblies with tight tolerances.</li>
-            <li>Streamlined cutting sequences to optimize material use and reduce cycle time.</li>
-          </ul>
-        </article>
-      </section>
+<p class="role">Application Engineer | Vinnotek Innovative Technologies JSC</p>
+<p class="meta">Ho Chi Minh City, Vietnam | Apr 2026 - Present</p>
+<ul>
+  <li><b>ATLAS lead-intelligence pipeline (project owner):</b> Built a one-command pipeline that collects companies
+      from two industry directories and the Brave Search API, freezes the source evidence, deduplicates across
+      sources, resolves official websites with Brave plus a local LLM, enriches company fields, scores each
+      company A/B/C/D with qwen3:14b on Ollama, validates the output, and stages it for human review.</li>
+  <li>Designed rulebook-driven LLM scoring: sales staff tune ICP weights and tier thresholds in an Excel template that
+      the scorer reads, with no code change. Several ICP rulebooks run side by side, each with its own versioned scorer.</li>
+  <li>Made every run reproducible: each run gets its own database profile that records the prompt version, rulebook
+      hash, model digest, fixed seed, and counts, so scores from different models or rulebooks are never mixed.</li>
+  <li>Designed a blind evaluation of scorer versions against independent sales-reviewer labels. Traced the older
+      version's errors to an evidence-sufficiency gap in the scoring weights rather than the model, and closed it with
+      a single, measured parameter change.</li>
+  <li><b>ATLAS FORGE review app:</b> Built a FastAPI + SQLite web app where named reviewers rate AI-scored leads.
+      It has role-based accounts, blind review batches that hide model tiers until a batch closes, a queue for
+      ambiguous duplicates, verified rolling backups, and data export. It runs on a team workstation and starts on boot.</li>
+  <li>Enforced human-in-the-loop guardrails: the pipeline never overwrites reviewed values, never contacts a company,
+      and never writes to the CRM. Only leads a human rates A or B move on to sales.</li>
+  <li><b>ESA (Early Signal Algorithm):</b> Built an agentic research workflow in which Claude Code agents read public
+      news, judge buying signals, and build evidence-backed reasoning maps. Code checks every quoted fact against
+      the fetched page. Added a search budget layer, a signal index, and a backtest tool, and set acceptance gates
+      with negative controls. ESA output now feeds the ATLAS pipeline as its first input.</li>
+  <li><b>Odoo MCP server:</b> Wrote a Python MCP server (mcp SDK, httpx) that lets AI agents search, read, create,
+      and update ERP records. Deletes, link removal, and email sending are blocked in code, and a read-only switch is
+      available. Wrote the agent playbook (a Claude Code skill) for project-status updates.</li>
+  <li><b>SLM Printability Checker:</b> Co-developed with my manager a browser-based LPBF printability tool (STEP/STL
+      import, layer slicing, DfAM checks) that AI agents drive through 36 MCP tools. Built its HTML report with fix guidance, fixed large-file loading in
+      headless Edge, and added an asynchronous pending/wait pattern to work around a 60-second MCP call limit
+      (tested on a 2.4-million-triangle part).</li>
+  <li><b>Sales Academy training app:</b> Built a bilingual (English/Vietnamese) training platform on Cloudflare Workers
+      with a real-time multiplayer quiz on Durable Objects, a bilingual question bank, presentation decks with PDF export,
+      and an admin editor. Ran parallel LLM reviewer agents under one
+      style guide to check every localization edit.</li>
+  <li>Built a copper cold-plate design workflow for RTX 4090 and RTX 5090 GPUs: Python thermal solvers and a React/TypeScript/Three.js
+      review app for candidate comparison, junction-to-coolant KPIs, manufacturability screening, and report export.</li>
+  <li>Turn B2B customer requirements into additive-manufacturing proposals. Install and support Nikon SLM and
+      Raise3D systems, and train customer operators.</li>
+</ul>
 
-      <section>
-        <h2>Selected Engineering Projects</h2>
-        <div class="project-list">
-          <article>
-            <h3>Resistojet Nozzle Thruster Upgrade (Capstone)</h3>
-            <p>Led thermal and structural design for a warm-gas resistojet upgrade to an R134a cold-gas CubeSat propulsion test system; produced AutoCAD component models, Python thermal simulations, thrust baseline analysis (18.76 mN single-thruster), material recommendations, and future vacuum-test planning.</p>
-          </article>
-          <article>
-            <h3>Cold Plate Master Baseline Viewer</h3>
-            <p>Built an internal engineering viewer for GPU cold-plate baseline review, including live candidate comparison, junction-to-coolant KPI tracking, manufacturability status, 3D geometry viewing, optimizer support, and report export.</p>
-          </article>
-          <article>
-            <h3>Shock Tube Fanno Flow Analysis</h3>
-            <p>Processed Kistler pressure transducer voltage data using calibration, smoothing, pressure ratios, normal-shock relations, and Fanno-flow equations while documenting timing and reflected-shock uncertainty.</p>
-          </article>
-          <article>
-            <h3>SR-30 Gas Turbine Performance Analysis</h3>
-            <p>Analyzed turbojet lab data at 50,000 and 70,000 RPM to estimate thrust, compressor work, turbine work, fuel-flow behavior, and thermal efficiency with data-quality caveats.</p>
-          </article>
-          <article>
-            <h3>Wind Tunnel Wing Aerodynamics Analysis</h3>
-            <p>Computed lift, drag, and moment coefficients and drag polar behavior from wind-tunnel force and moment data across angle-of-attack sweeps at approximately Re 200,000 and Re 500,000.</p>
-          </article>
-          <article>
-            <h3>Modal Wing Vibration Analysis</h3>
-            <p>Analyzed wing modal response across measurement nodes to identify natural frequencies near 16.67-16.93 Hz, damping, amplitude distribution, and quality-factor trends with contour visualization.</p>
-          </article>
-          <article>
-            <h3>Turbofan Cycle Performance Modeling</h3>
-            <p>Modeled specific thrust and TSFC across compressor pressure-ratio sweeps (1 to 15) and bypass-ratio sweeps at M0 = 2.5, static sea-level, and M0 = 0.85 flight cases.</p>
-          </article>
-          <article>
-            <h3>Probabilistic Engineering Design and Optimization</h3>
-            <p>Applied response surface methodology, factorial design, regression modeling, Monte Carlo simulation, confidence intervals, and KKT-based optimization to engineering design problems.</p>
-          </article>
-          <article>
-            <h3>Balloon Satellite "Poseiden"</h3>
-            <p>Worked on a Team Helios balloon satellite system measuring temperature, pressure, altitude, and humidity during flight.</p>
-          </article>
-          <article>
-            <h3>Aircraft Senior Design and Flight Testing</h3>
-            <p>Contributed to aircraft senior design and flight-test analysis activities involving aerospace design methods, data collection, and technical reporting.</p>
-          </article>
-          <article>
-            <h3>Engineering Code Repository</h3>
-            <p>Maintains a public GitHub repository with FEA beam analysis, shock tube processing, turbojet analysis, uncertainty/RSM analysis, vehicle efficiency modeling, and embedded-style camera system code.</p>
-          </article>
-        </div>
-      </section>
+<p class="role">Propulsion Team Lead and Systems Member | Missouri S&amp;T Satellite Research Team (M-SAT)</p>
+<p class="meta">Rolla, MO, USA | Aug 2023 - May 2025</p>
+<ul>
+  <li>Worked on propulsion, command and data handling, and mechanical integration for the NASA-backed M3 3U CubeSat,
+      launched on a SpaceX Falcon 9 in March 2024 through NASA's CubeSat Launch Initiative.</li>
+  <li>Programmed and tested flight-computer and power boards in C++ and integrated Iridium satellite communications.</li>
+  <li>Built repeatable data-reduction workflows for Arduino-controlled thruster vacuum tests (18.76 mN baseline) and
+      found the causes of poor multi-thruster scaling.</li>
+  <li>Led a resistojet upgrade using Python thermal-fluid models for heating, convection, conduction, and heater-wire
+      sizing (35.64 W heater power).</li>
+</ul>
 
-      <section>
-        <h2>Technical Skills</h2>
-        <div class="skill-grid">
-          <p><strong>Aerospace:</strong> propulsion, cold-gas thrusters, resistojet thermal modeling, compressible flow, Fanno flow, normal shock and isentropic relations, gas turbine analysis, turbofan cycle modeling, aerodynamics, heat transfer, thermal resistance networks, finite difference methods.</p>
-          <p><strong>Programming:</strong> Python, NumPy, Matplotlib, MATLAB, Octave, C++, C, Arduino, PowerShell, Node.js, TypeScript, React, Three.js, Excel engineering computation, Monte Carlo, RSM, root solving.</p>
-          <p><strong>CAD and tools:</strong> AutoCAD, SolidWorks, Fusion 360, FreeCAD, CQ-Editor, ZW3D and CAD tool evaluation, LaTeX, Overleaf, AIAA formatting, Git, VS Code, technical documentation.</p>
-          <p><strong>Testing and AM:</strong> Arduino MEGA 2560, solenoid valve control, 12 V DC systems, pressure transducers, vacuum-chamber planning, wire harnessing, cleanroom assembly, wind-tunnel data, gas turbine lab data, copper AM screening, FDM/FFF, continuous-fiber FDM, DfAM.</p>
-        </div>
-      </section>
+<p class="role">CNC Laser Technician | CR Metals Inc.</p>
+<p class="meta">St. Louis, MO, USA | Jun 2021 - Jun 2022</p>
+<ul>
+  <li>Read engineering drawings and AutoCAD layouts, ran Amada CNC laser systems, and improved nesting and cutting
+      sequences for material use and cycle time.</li>
+</ul>
 
-      <section>
-        <h2>References</h2>
-        <p>Available upon request.</p>
-      </section>
-    </main>
-  </body>
+<h2>Education</h2>
+<p><b>Missouri University of Science and Technology</b> | B.S. Aerospace Engineering | May 2025 | GPA 3.15/4.00<br>
+Relevant coursework: C++ Programming, Probabilistic Engineering Design, Optimization, Experimental Methods,
+Heat Transfer, Thermodynamics, Propulsion, Compressible Flow.</p>
+<p><b>John Wood Community College</b> | A.S. Engineering | 2021 | Co-founder, Engineering Club</p>
+
+<h2>Additional Projects</h2>
+<p class="proj"><b>Probabilistic Design and Optimization:</b> factorial design, regression, response surface
+methodology, Monte Carlo simulation, confidence intervals, and KKT-based optimization.</p>
+<p class="proj"><b>Aerospace Data Analysis (Python, MATLAB):</b> processed shock-tube, turbojet, wind-tunnel, and
+modal-test data with calibration, smoothing, physics-based transforms, and measurement-quality checks
+(<span style="white-space:nowrap">github.com/hieuhoang1910/my-codes</span>).</p>
+
+<h2>Languages</h2>
+<p>English (fluent; studied and graduated in the United States), Vietnamese (native)</p>
+
+</body>
 </html>

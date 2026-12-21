@@ -1,370 +1,302 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Portfolio for Hieu Hoang, an aerospace engineer focused on propulsion, thermal analysis, spacecraft systems, engineering computation, and AI-assisted engineering workflows."
-    />
-    <meta name="theme-color" content="#071118" />
-    <meta property="og:title" content="Hieu Hoang | Aerospace Engineering Portfolio" />
-    <meta property="og:description" content="Aerospace engineer focused on propulsion, thermal analysis, spacecraft systems, and AI-assisted engineering workflows." />
-    <meta property="og:image" content="https://hieuhoang1910.github.io/assets/share/hieu-card.png" />
-    <meta property="og:url" content="https://hieuhoang1910.github.io/" />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <title>Hieu Hoang | Aerospace Engineering Portfolio</title>
-    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="assets/vendor/phosphor/style.css" />
-    <link rel="stylesheet" href="assets/css/styles.css" />
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-
-    <header class="site-header">
-      <nav class="nav-shell" aria-label="Primary navigation">
-        <a class="brand-mark" href="#home" aria-label="Hieu Hoang home">
-          <span class="brand-symbol">HH</span>
-          <span>
-            <strong>Hieu Hoang</strong>
-            <small>Aerospace engineer</small>
-          </span>
-        </a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
-          <span class="icon-lines" aria-hidden="true"></span>
-          <span class="sr-only">Toggle navigation</span>
-        </button>
-        <div class="nav-links" id="nav-links">
-          <a href="#projects">Projects</a>
-          <a href="#github">GitHub</a>
-          <a href="#skills">Skills</a>
-          <a href="#resume">Resume</a>
-          <a class="nav-contact" href="#contact">Contact</a>
-        </div>
-      </nav>
-    </header>
-
-    <main id="main">
-      <section class="section intro-section" id="home" aria-labelledby="hero-title">
-        <div class="intro-layout">
-          <div class="intro-copy">
-            <p class="eyebrow">Hieu Hoang | Application Engineer at Vinnotek</p>
-            <h1 id="hero-title">Aerospace engineer building systems from physics to test.</h1>
-            <p class="intro-lede">
-              I work across propulsion, spacecraft hardware, thermal-fluid analysis, and computational
-              engineering - from NASA-backed CubeSat work at Missouri S&T to copper-AM cold-plate design
-              and AI-assisted engineering automation at Vinnotek.
-            </p>
-            <div class="hero-actions" aria-label="Primary actions">
-              <a class="button primary" href="#projects">
-                <span data-icon="grid"></span>
-                View projects
-              </a>
-              <a class="button secondary" href="downloads/Hieu_Hoang_Resume.pdf" download="Hieu_Hoang_Resume.pdf">
-                <span data-icon="download"></span>
-                Download resume
-              </a>
-              <a class="button ghost" href="#contact">
-                <span data-icon="mail"></span>
-                Contact
-              </a>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hieu Hoang: AI engineer in Ho Chi Minh City</title>
+<meta name="description" content="Hieu Hoang builds local LLM pipelines, MCP servers and review apps at Vinnotek, after flight hardware work on NASA's M3 CubeSat.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hieu Hoang: AI engineer in Ho Chi Minh City">
+<meta property="og:description" content="Local LLM pipelines, MCP servers and review apps, with an aerospace engineering degree behind them.">
+<meta property="og:image" content="https://hieuhoang1910.github.io/assets/share/portfolio-share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://hieuhoang1910.github.io/">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/kit/system.css">
+<link rel="stylesheet" href="assets/kit/ui/cards.css">
+<link rel="stylesheet" href="assets/kit/motion/motion.css">
+<link rel="stylesheet" href="assets/kit/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/kit/layout/layout.css">
+<link rel="stylesheet" href="assets/kit/icons/icon.css">
+<style>
+:root {
+  --p-bg: #ffffff; --p-surface: #f3f3f3; --p-ink: #232323; --p-muted: #686868;
+  --p-accent: #a1ffcb; --p-accent-ink: #232323; --p-action: #232323; --p-action-ink: #ffffff;
+  --p-inv-bg: #232323; --p-inv-surface: #303030; --p-inv-ink: #ffffff; --p-inv-muted: #a4a4a4;
+  --p-inv-accent: #a1ffcb; --p-inv-accent-ink: #232323; --p-inv-action: #a1ffcb; --p-inv-action-ink: #232323;
+  --font-display: "Hanken Grotesk", system-ui, sans-serif;
+  --font-text: "Hanken Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.03em;
+  --display-tracking-xl: -0.038em;
+}
+</style>
+<link rel="stylesheet" href="assets/kit/diagrams/diagram.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/kit/moments/moments.js">
+<link rel="modulepreload" href="assets/kit/moments/lib.js">
+<link rel="modulepreload" href="assets/kit/moments/pinned-chapters/moment.js">
+<!-- page CSS: inside visuals only, one --p-h for the card group -->
+<style>
+  #projects .panel { --p-h: 380px; }
+  #projects .panel > img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 0 0; }
+  .rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-body); line-height: 1.5; margin-top: 2px; }
+  .toolwall { margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gutter); align-content: start; }
+  .toolwall li { list-style: none; display: flex; align-items: center; gap: var(--s-4); padding: var(--s-4) 0; border-top: 1px solid var(--line); font-size: var(--t-body); }
+  #coldplate .frame { height: 440px; }
+  main [data-moment="pinned-chapters"][data-moment].is-live#cubesat > .mo-pc__grid { align-content: start; padding-top: calc(var(--nav, 72px) + var(--s-8)); }
+  #coldplate .frame > img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
+  @media (min-width: 640px) and (max-width: 1023px) {
+    .toolwall { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    #cubesat:not(.is-live) .mo-pc__visual > img { aspect-ratio: 16 / 9; }
+    #coldplate .frame { height: auto; aspect-ratio: 6 / 5; }
+    #experience .frame--fill { height: 260px; margin-top: var(--s-7); }
+  }
+  @media (max-width: 639px) {
+    #projects .panel { --p-h: 450px; }
+    .toolwall { grid-template-columns: minmax(0, 1fr); }
+    #coldplate .frame { height: auto; aspect-ratio: 5 / 6; }
+    #coldplate .frame > img { object-position: 0 0; }
+    main > #cubesat[data-moment]:not(.is-live) { min-height: 200svh; }
+    #cubesat:not(.is-live) .mo-pc__visual > img { aspect-ratio: 1 / 1; max-height: none; }
+    #experience .frame--fill { height: 790px; margin-top: var(--s-6); }
+  }
+</style>
+</head>
+<body>
+<!-- type: service (a person is hired: an AI engineer's portfolio)
+     deal: hero split (re-dealt: no photograph reaches 1920 px for the photo hero), nav nav-mega, close close-type,
+     footer footer-columns (re-dealt from footer-visit: there is no door to visit), rhythm dark-band, buttons block,
+     mark arc, palette white-mint-tiles (a white ground and one mint accent: a clean engineering page where the
+     screenshots and photographs carry the colour), type hanken. Grounds and effects: none (kind other).
+     moments: pinned-chapters in #cubesat (three steps of the M-SAT work, one photograph each)
+     voice: technical-dry, first person; numbers from the vault and the public M-SAT pages only
+     plan at 1440x900:
+       hero      split: who and what, the outdoor portrait                       1 screen
+       projects  two open cards: ATLAS (still diagram), SLM checker (screenshot)  1 screen
+       agents    dark band: rows of four tools beside real tool icons            1 screen
+       cubesat   pinned-chapters: M3 boards, integration, thrusters (3 photos)   2 screens
+       coldplate head row and the viewer screenshot across the wrap             1 screen
+       experience rows of jobs and degrees beside the blazer portrait            1 screen
+       footer.closing close-type (Email Hieu) and footer-columns                 1 screen -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Hieu Hoang</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item">
+        <a class="nav__link" href="#projects">Projects <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-3">
+              <p class="t-label">AI systems</p>
+              <a href="#projects">ATLAS pipeline<span>Ranks leads with a local LLM</span></a>
+              <a href="#projects">SLM checker<span>Print checks for AI agents</span></a>
+              <a href="#agents">ESA news agents<span>Buying signals from the news</span></a>
             </div>
-            <div class="story-stat-row intro-stats">
-              <span><strong>NASA M3</strong> CubeSat, Falcon 9 2024</span>
-              <span><strong>18.76 mN</strong> cold-gas baseline</span>
-              <span><strong>Copper AM</strong> cold-plate R&D</span>
+            <div class="menu-col span-3">
+              <p class="t-label">Engineering</p>
+              <a href="#cubesat">M3 CubeSat<span>Boards, harnesses, thrusters</span></a>
+              <a href="#coldplate">Cold plate viewer<span>Copper GPU cooling designs</span></a>
+              <a href="#experience">Experience<span>Jobs and degrees</span></a>
             </div>
-          </div>
-          <figure class="intro-photo">
-            <img src="assets/images/profile/hieu-profile-portrait.jpg" alt="Portrait of Hieu Hoang" />
-          </figure>
-        </div>
-      </section>
-
-      <section class="section about-section" id="about" aria-labelledby="about-title">
-        <div class="section-heading">
-          <p class="eyebrow">Profile</p>
-          <h2 id="about-title">Engineering direction</h2>
-        </div>
-        <div class="about-layout">
-          <figure class="about-photo">
-            <img
-              src="assets/images/profile/hieu-outdoor-jacket.webp"
-              alt="Hieu Hoang outdoors in a dark jacket"
-              loading="lazy"
-            />
-          </figure>
-          <div class="about-copy">
-            <p>
-              I am an aerospace engineering graduate focused on propulsion systems, spacecraft hardware,
-              thermal-fluid analysis, and computational engineering. I like work where the physics, code, CAD,
-              instrumentation, and final technical story all need to agree.
-            </p>
-            <p>
-              My academic project base includes cold-gas and resistojet thruster research, shock-tube pressure
-              processing, SR-30 gas turbine analysis, wind-tunnel coefficient extraction, modal wing analysis, and
-              turbofan cycle modeling. My newer Vinnotek work adds copper-AM cold-plate analysis, additive
-              manufacturing screening, internal AI automation, and practical technical documentation.
-            </p>
-          </div>
-          <div class="principles-panel">
-            <h3>What I bring</h3>
-            <ul>
-              <li>Derive the model, write the code, and check the assumptions.</li>
-              <li>Turn imperfect experimental data into defensible engineering decisions.</li>
-              <li>Bridge aerospace analysis, CAD, AM process constraints, and test planning.</li>
-              <li>Use AI tools as engineering accelerators, with traceability and human review.</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="atlas-section" id="projects" aria-labelledby="atlas-title">
-        <div class="atlas-stage">
-          <div class="atlas-heading">
-            <div>
-              <p class="atlas-counter"><span id="atlas-current">01</span> / 05</p>
-              <h2 id="atlas-title">From propulsion<br />to thermal systems,<br />every assumption<br />should survive the test.</h2>
-            </div>
-            <p class="atlas-intro">I design, build, and validate aerospace systems where physics, computation, and manufacture meet.</p>
-          </div>
-          <aside class="atlas-project-detail" id="atlas-project-detail" aria-live="polite">
-            <p class="atlas-detail-source" id="atlas-detail-source">Academic propulsion</p>
-            <h3 id="atlas-detail-title">Resistojet Nozzle Thruster Upgrade</h3>
-            <p class="atlas-detail-summary" id="atlas-detail-summary">Led a CubeSat-class propulsion upgrade linking R134a test data, thermal modeling, heater sizing, and future vacuum-test planning.</p>
-            <div class="atlas-detail-footer">
-              <div class="atlas-detail-metric">
-                <span id="atlas-detail-metric-label">Single-thruster baseline</span>
-                <strong><span id="atlas-detail-metric-value">18.76</span> <small id="atlas-detail-metric-unit">mN</small></strong>
-              </div>
-              <button id="atlas-inspect" type="button">
-                Inspect <i class="ph ph-arrow-right" aria-hidden="true"></i>
-              </button>
-            </div>
-          </aside>
-          <div class="atlas-viewport" id="atlas-canvas-host" aria-label="Revolving 3D project atlas"></div>
-          <div class="atlas-fallback" aria-hidden="true" id="atlas-fallback"></div>
-          <div class="atlas-controls" id="atlas-controls" aria-label="Choose featured project"></div>
-          <div class="atlas-arc" aria-hidden="true"><span id="atlas-arc-dot"></span></div>
-        </div>
-      </section>
-
-      <section class="featured-scroll" id="featured-work" aria-labelledby="featured-title">
-        <div class="featured-stage">
-          <div class="featured-starfield" id="featured-starfield" aria-hidden="true"></div>
-          <div class="featured-copy" id="featured-copy">
-            <p class="featured-count"><span id="featured-current">01</span> / 05</p>
-            <p class="featured-kicker" id="featured-kicker">Academic propulsion</p>
-            <h2 id="featured-title">Resistojet Nozzle Thruster Upgrade</h2>
-            <div class="featured-tags" id="featured-tags"></div>
-            <p class="featured-summary" id="featured-summary"></p>
-            <div class="featured-metric">
-              <span id="featured-metric-label">Baseline thrust</span>
-              <strong id="featured-metric-value">18.76</strong>
-              <small id="featured-metric-unit">mN</small>
-            </div>
-            <button class="featured-inspect" id="featured-inspect" type="button">
-              Inspect project <i class="ph ph-arrow-right" aria-hidden="true"></i>
-            </button>
-          </div>
-          <figure class="featured-media">
-            <img id="featured-image" src="assets/images/projects/msat-mr-mrs-thruster.jpg" alt="M-SAT cold-gas thruster hardware" />
-            <figcaption id="featured-caption">Photo: M-SAT public propulsion page</figcaption>
-          </figure>
-          <div class="featured-nav">
-            <button id="featured-prev" type="button" aria-label="Previous featured project"><i class="ph ph-arrow-left" aria-hidden="true"></i></button>
-            <div id="featured-progress" aria-label="Featured project progress"></div>
-            <button id="featured-next" type="button" aria-label="Next featured project"><i class="ph ph-arrow-right" aria-hidden="true"></i></button>
-          </div>
-        </div>
-      </section>
-
-      <section class="section projects-section" id="work-archive" aria-labelledby="projects-title">
-        <div class="section-heading wide">
-          <div>
-            <p class="eyebrow">Engineering archive</p>
-            <h2 id="projects-title">Additional work</h2>
-          </div>
-          <p>
-            Academic and GitHub projects are shown in full detail. Vinnotek and client work is presented
-            at a level that keeps customer-specific data confidential.
-          </p>
-        </div>
-
-        <div class="project-toolbar" role="region" aria-label="Project filters">
-          <div class="search-control">
-            <span data-icon="search"></span>
-            <input id="project-search" type="search" placeholder="Search projects, tools, or tags" autocomplete="off" />
-          </div>
-          <div class="filter-row" id="filter-row" aria-label="Category filters"></div>
-        </div>
-
-        <div class="project-grid" id="project-grid"></div>
-      </section>
-
-      <section class="section github-section" id="github" aria-labelledby="github-title">
-        <div class="section-heading wide">
-          <div>
-            <p class="eyebrow">Code evidence</p>
-            <h2 id="github-title">GitHub repository snapshot</h2>
-          </div>
-          <p>
-            Verified from the public GitHub profile on July 9, 2026. The strongest repository is
-            <a href="https://github.com/hieuhoang1910/my-codes" target="_blank" rel="noopener noreferrer">my-codes</a>.
-          </p>
-        </div>
-
-        <div class="github-layout">
-          <article class="repo-card">
-            <div class="repo-card-head">
-              <span data-icon="github"></span>
-              <div>
-                <h3>my-codes</h3>
-                <p>Engineering code projects across C++, MATLAB, Python, C, and aerospace computation.</p>
-              </div>
-            </div>
-            <div class="repo-meta">
-              <span>Public</span>
-              <span>1 star</span>
-              <span>15 commits visible</span>
-            </div>
-            <div class="language-stack" aria-label="Repository language mix">
-              <span style="--w: 42.1%; --c: #5cc8ff" title="C++ 42.1%"></span>
-              <span style="--w: 29.2%; --c: #f6b14b" title="MATLAB 29.2%"></span>
-              <span style="--w: 24.4%; --c: #67d28f" title="Python 24.4%"></span>
-              <span style="--w: 4.3%; --c: #e66d8f" title="C 4.3%"></span>
-            </div>
-            <div class="language-legend">
-              <span><i style="background:#5cc8ff"></i>C++ 42.1%</span>
-              <span><i style="background:#f6b14b"></i>MATLAB 29.2%</span>
-              <span><i style="background:#67d28f"></i>Python 24.4%</span>
-              <span><i style="background:#e66d8f"></i>C 4.3%</span>
-            </div>
-            <a class="button secondary" href="https://github.com/hieuhoang1910/my-codes" target="_blank" rel="noopener noreferrer">
-              <span data-icon="external"></span>
-              Open repository
+            <a class="menu-card span-3 start-10" href="#cubesat">
+              <div class="panel"><img loading="lazy" width="640" height="426" class="frame__img" src="assets/images/portfolio/msat-team-640.webp" alt="The Missouri S&amp;T satellite research team standing together in their lab" data-source="client" data-subject="M-SAT team"></div>
+              <span class="t-card">NASA M3 CubeSat</span>
+              <span class="t-small muted">Launched on a Falcon 9, March 2024</span>
             </a>
-          </article>
-
-          <div class="repo-index" id="repo-index"></div>
-        </div>
-      </section>
-
-      <section class="section skills-section" id="skills" aria-labelledby="skills-title">
-        <div class="section-heading">
-          <p class="eyebrow">Technical range</p>
-          <h2 id="skills-title">Skills and tools</h2>
-        </div>
-        <div class="skills-grid" id="skills-grid"></div>
-      </section>
-
-      <section class="section resume-section" id="resume" aria-labelledby="resume-title">
-        <div class="section-heading wide">
-          <div>
-            <p class="eyebrow">Resume</p>
-            <h2 id="resume-title">Condensed engineering resume</h2>
-          </div>
-          <a class="button ghost" href="downloads/Hieu_Hoang_Resume.pdf" download="Hieu_Hoang_Resume.pdf">
-            <span data-icon="download"></span>
-            Download resume PDF
-          </a>
-        </div>
-
-        <div class="resume-layout">
-          <div class="timeline">
-            <article>
-              <span>2024</span>
-              <h3>NASA M3 CubeSat launched</h3>
-              <p>Supported the NASA-backed M3 (Multi-Mode Mission) 3U CubeSat as an M-SAT member - C++ flight computer and EPS testing, Iridium radio integration, cleanroom wire-harness assembly - launched on a SpaceX Falcon 9 under the CubeSat Launch Initiative.</p>
-            </article>
-            <article>
-              <span>2025</span>
-              <h3>B.S. Aerospace Engineering</h3>
-              <p>Missouri University of Science and Technology. Focus: propulsion, compressible flow, thermal-fluid analysis, experimental methods, aerospace design, and engineering computation.</p>
-            </article>
-            <article>
-              <span>2025</span>
-              <h3>Propulsion Research Team Five Lead</h3>
-              <p>Led resistojet upgrade analysis for a CubeSat-class R134a cold-gas propulsion setup, including thermal modeling, prior test-data review, and future hardware recommendations.</p>
-            </article>
-            <article>
-              <span>2026</span>
-              <h3>Application Engineer, Vinnotek</h3>
-              <p>Worked across copper-AM thermal design, AM technical screening, AI-assisted presales automation, and reusable engineering documentation.</p>
-            </article>
-          </div>
-          <div class="resume-summary">
-            <h3>Target roles</h3>
-            <div class="chip-cloud">
-              <span>Aerospace engineer</span>
-              <span>Propulsion engineer</span>
-              <span>Thermal-fluid engineer</span>
-              <span>Spacecraft systems engineer</span>
-              <span>Aerospace R&D engineer</span>
-              <span>Engineering automation builder</span>
-            </div>
-            <div class="resume-links">
-              <a href="resume.html">Printable HTML resume</a>
-              <a href="downloads/resume.md">ATS Markdown resume</a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="contact-section" id="contact" aria-labelledby="contact-title">
-        <div class="contact-stage">
-          <div class="contact-starfield" id="contact-starfield" aria-hidden="true"></div>
-          <figure class="contact-moon" aria-hidden="true">
-            <img src="assets/images/contact/nasa-full-moon-3k.webp" alt="" />
-          </figure>
-          <div class="contact-orbit">
-            <p class="contact-label">Contact / Collaboration</p>
-            <h2 id="contact-title">Ready for the<br />next mission.</h2>
-            <a class="contact-cta" href="mailto:hieuhoang1910@outlook.com">
-              Start a conversation <i class="ph ph-arrow-right" aria-hidden="true"></i>
-            </a>
-          </div>
-          <div class="contact-index">
-            <a href="mailto:hieuhoang1910@outlook.com"><span>Email</span><strong>hieuhoang1910@outlook.com</strong></a>
-            <a href="tel:+84865508438"><span>Phone</span><strong>+84 86 550 8438</strong></a>
-            <a href="https://www.linkedin.com/in/hieu-hoang-8b195224a/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>hieu-hoang <i class="ph ph-arrow-up-right" aria-hidden="true"></i></strong></a>
-            <a href="https://github.com/hieuhoang1910?tab=repositories" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>hieuhoang1910 <i class="ph ph-arrow-up-right" aria-hidden="true"></i></strong></a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <p>Built from personal project notes, public GitHub data, and public M-SAT / Missouri S&T pages.</p>
-      <p>Project photo credits: Missouri S&T News and M-SAT public site pages.</p>
-    </footer>
-
-    <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
-      <div class="dialog-shell">
-        <button class="icon-button close-dialog" type="button" aria-label="Close project detail">
-          <span data-icon="close"></span>
-        </button>
-        <div class="dialog-media" id="dialog-media"></div>
-        <div class="dialog-content">
-          <p class="eyebrow" id="dialog-kicker"></p>
-          <h2 id="dialog-title"></h2>
-          <p id="dialog-summary"></p>
-          <div class="detail-grid" id="dialog-details"></div>
-          <div class="detail-section">
-            <h3>Highlights</h3>
-            <ul id="dialog-highlights"></ul>
-          </div>
-          <div class="detail-section">
-            <h3>Methods and tools</h3>
-            <div class="chip-cloud" id="dialog-tools"></div>
           </div>
         </div>
       </div>
-    </dialog>
+      <div class="nav__item"><a class="nav__link" href="#agents">Agents</a></div>
+      <div class="nav__item"><a class="nav__link" href="#cubesat">CubeSat</a></div>
+      <div class="nav__item"><a class="nav__link" href="#coldplate">Thermal</a></div>
+      <div class="nav__item"><a class="nav__link" href="#experience">Experience</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="mailto:hieuhoang1910@outlook.com">Email Hieu</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
 
-    <script src="assets/js/app.js" defer></script>
-    <script type="module" src="assets/js/atlas3d.js"></script>
-    <script type="module" src="assets/js/space-motion.js"></script>
-  </body>
+<main id="top">
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>Application Engineer at Vinnotek since April 2026</p>
+        <h1 id="hero-h">AI engineer for LLM pipelines and agent tools</h1>
+        <p class="hero__lead">I build local LLM scoring pipelines, MCP servers and the review apps around them in Ho Chi Minh City. Before that, flight hardware for NASA's M3 CubeSat.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="mailto:hieuhoang1910@outlook.com">Email Hieu<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#projects">See the projects</a></div>
+      </div>
+      <div class="hero__media span-6 start-7">
+        <img width="1200" height="800" src="assets/images/portfolio/hieu-outdoor-jacket-1200.webp" srcset="assets/images/portfolio/hieu-outdoor-jacket-720.webp 720w, assets/images/portfolio/hieu-outdoor-jacket-1200.webp 1200w" sizes="(max-width: 639px) 720px, 1200px" alt="Hieu Hoang outdoors in a dark jacket with a Flight Qualified tag, smiling at the camera" style="--ly-pos: 52% 30%" fetchpriority="high" data-source="client" data-subject="Hieu Hoang">
+        <div class="ly-float">
+          <div class="ly-float__row"><span class="ly-live">Now building</span><span>Vinnotek</span></div>
+          <div class="ly-float__title">News agents that feed the ATLAS lead pipeline</div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="projects" style="--hm: 2" aria-labelledby="projects-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="projects-h">AI systems I built at Vinnotek</h2>
+        <p>Both run on company machines, so lead data and customer CAD files stay in the building.</p>
+      </div>
+      <div class="grid">
+        <article class="card card--row card--open span-6 m-nolift">
+          <h3 class="t-card">ATLAS lead scoring on Qwen3-14B</h3>
+          <p>ATLAS gathers companies from two directories and Brave Search, removes duplicates and scores each A to D with Qwen3-14B on Ollama.</p>
+          <div class="panel" data-visual>
+            <div class="dg" data-diagram data-dg-still><script type="application/json">{"layout":"fanin","alt":"Trade show exhibitors, industry members, Brave Search results and news agents flow into a local Qwen3-14B scorer, then to human review.","sources":[{"label":"Exhibitors","icon":"ui:building-2","sub":"Trade show"},{"label":"Members","icon":"ui:factory","sub":"Industry body"},{"label":"Brave Search","icon":"brave","sub":"Web"},{"label":"ESA agents","icon":"claude-code","sub":"News"}],"target":{"label":"Qwen3-14B","icon":"ollama"},"then":{"label":"Human review","icon":"ui:user-check","meta":"FORGE"}}</script></div>
+          </div>
+        </article>
+        <article class="card card--row card--open span-6 m-nolift">
+          <h3 class="t-card">SLM checker for metal 3D printing</h3>
+          <p>Built with my manager: it slices a STEP file layer by layer and gives AI agents 36 MCP tools to run each check.</p>
+          <div class="panel frame">
+            <img width="740" height="462" src="assets/images/portfolio/slm-checker-740.webp" alt="The SLM Printability Checker showing a test part with thin walls, gaps and overhangs coloured, and a list of failed checks" loading="lazy" data-source="client" data-subject="SLM Printability Checker">
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-inverse" id="agents" style="--hm: 2" aria-labelledby="agents-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="agents-h">Agents, MCP servers and review apps</h2>
+          <p>Claude Code runs the research steps. Scoring stays on a local model.</p>
+        </div>
+        <ul class="rows">
+          <li><span class="rows__name">ESA news agents<small>Claude Code agents read the news for buying signals. Code checks each quote against its page.</small></span></li>
+          <li><span class="rows__name">ATLAS FORGE<small>A FastAPI and SQLite app where reviewers rate leads before they see the model's tier.</small></span></li>
+          <li><span class="rows__name">Odoo MCP server<small>Lets agents read and update ERP records. Deletes and email are blocked in code.</small></span></li>
+          <li><span class="rows__name">Sales Academy<small>A bilingual training app on Cloudflare Workers with a live team quiz.</small></span></li>
+        </ul>
+      </div>
+      <div class="span-6 start-7" data-visual>
+        <ul class="toolwall" aria-label="Tools I build with">
+          <li><img loading="lazy" width="32" height="32" class="ic ic-32" data-icon="claude-code" src="assets/kit/icons/claude-code.svg" alt="">Claude Code</li>
+          <li><img loading="lazy" width="32" height="32" class="ic ic-32 ic-ink" data-icon="ollama" src="assets/kit/icons/ollama.svg" alt="">Ollama</li>
+          <li><img loading="lazy" width="32" height="32" class="ic ic-32" data-icon="python" src="assets/kit/icons/python.svg" alt="">Python</li>
+          <li><img loading="lazy" width="32" height="32" class="ic ic-32" data-icon="fastapi" src="assets/kit/icons/fastapi.svg" alt="">FastAPI</li>
+          <li><img loading="lazy" width="32" height="32" class="ic ic-32" data-icon="git" src="assets/kit/icons/git.svg" alt="">Git</li>
+          <li><img loading="lazy" width="32" height="32" class="ic ic-32" data-icon="typescript" src="assets/kit/icons/typescript.svg" alt="">TypeScript</li>
+          <li><img loading="lazy" width="32" height="32" class="ic ic-32" data-icon="nodejs" src="assets/kit/icons/nodejs.svg" alt="">Node.js</li>
+          <li><img loading="lazy" width="32" height="32" class="ic ic-32" data-icon="react" src="assets/kit/icons/react.svg" alt="">React</li>
+          <li><img loading="lazy" width="32" height="32" class="ic ic-32 ic-ink" data-icon="threejs" src="assets/kit/icons/threejs.svg" alt="">Three.js</li>
+          <li><img loading="lazy" width="32" height="32" class="ic ic-32" data-icon="cloudflare-workers" src="assets/kit/icons/cloudflare-workers.svg" alt="">Workers</li>
+          <li><img loading="lazy" width="32" height="32" class="ic ic-32" data-icon="brave" src="assets/kit/icons/brave.svg" alt="">Brave Search</li>
+          <li><img loading="lazy" width="32" height="32" class="ic ic-32 ic-ink" data-icon="github" src="assets/kit/icons/github.svg" alt="">GitHub</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cubesat" style="--h: 2" data-moment="pinned-chapters" aria-labelledby="cubesat-h">
+    <div class="wrap mo-pc__grid">
+      <div class="mo-pc__text">
+        <h2 id="cubesat-h">NASA's M3 CubeSat and the M-SAT thrusters</h2>
+        <ol class="mo-pc__steps">
+          <li class="mo-pc__step">
+            <h3>M3 flight computer and power boards</h3>
+            <p>I programmed and tested M3's flight computer and power boards in C++ and integrated its Iridium satellite radio.</p>
+            <figure class="mo-pc__visual"><img loading="lazy" width="1033" height="775" src="assets/images/portfolio/msat-pcb.webp" srcset="assets/images/portfolio/msat-pcb-600.webp 600w, assets/images/portfolio/msat-pcb.webp 1033w" sizes="(max-width: 1023px) 600px, 1033px" alt="Missouri S&amp;T satellite team members working on a student-designed circuit board" data-source="client" data-subject="M-SAT circuit board work"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>A 3U CubeSat on a Falcon 9</h3>
+            <p>I assembled wire harnesses in the cleanroom. M3 launched in March 2024 through NASA's CubeSat Launch Initiative.</p>
+            <figure class="mo-pc__visual"><img loading="lazy" width="768" height="1024" src="assets/images/portfolio/msat-structure.webp" srcset="assets/images/portfolio/msat-structure-600.webp 600w, assets/images/portfolio/msat-structure.webp 768w" sizes="(max-width: 1023px) 600px, 768px" alt="Close view of the CubeSat structure and its wiring" data-source="client" data-subject="M3 CubeSat structure"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>CubeSat thruster tests and a resistojet</h3>
+            <p>I reduced vacuum thrust data, 18.76 mN for one thruster, and led a resistojet redesign sized at 35.6 W of heater power.</p>
+            <figure class="mo-pc__visual"><img loading="lazy" width="1024" height="612" src="assets/images/portfolio/msat-thruster.webp" srcset="assets/images/portfolio/msat-thruster-600.webp 600w, assets/images/portfolio/msat-thruster.webp 1024w" sizes="(max-width: 1023px) 600px, 1024px" alt="The M-SAT cold-gas thruster hardware on the test bench" data-source="client" data-subject="M-SAT thruster"></figure>
+          </li>
+        </ol>
+      </div>
+      <div class="mo-pc__visuals frame"></div>
+    </div>
+  </section>
+
+  <section class="section" id="coldplate" aria-labelledby="coldplate-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="coldplate-h">Cold plate viewer for RTX 4090 and 5090 GPUs</h2>
+        <p>Python thermal solvers feed a React, TypeScript and Three.js app that ranks 3D-printed copper designs by junction-to-coolant resistance and pump power.</p>
+      </div>
+      <div class="frame frame--photo" data-visual>
+        <img width="1280" height="720" src="assets/images/portfolio/cold-plate-viewer.webp" srcset="assets/images/portfolio/cold-plate-viewer-740.webp 740w, assets/images/portfolio/cold-plate-viewer.webp 1280w" sizes="(max-width: 639px) 740px, 1280px" alt="The cold plate viewer comparing eight copper designs, with a 3D view and a junction-to-coolant resistance of 14.52 mK/W for the selected one" loading="lazy" data-source="client" data-subject="Cold plate viewer">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="experience" style="--hm: 2" aria-labelledby="experience-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="experience-h">Resume: jobs and the aerospace degree</h2>
+          <p>From cutting sheet metal to flight hardware to AI systems.</p>
+        </div>
+        <ul class="rows">
+          <li><span class="rows__name">Application Engineer, Vinnotek<small>AI automation and metal 3D printing</small></span><span class="rows__value">Apr 2026 to now</span></li>
+          <li><span class="rows__name">Propulsion team lead, M-SAT<small>Missouri S&amp;T satellite team</small></span><span class="rows__value">2023 to 2025</span></li>
+          <li><span class="rows__name">CNC laser technician, CR Metals<small>St. Louis, Missouri</small></span><span class="rows__value">2021 to 2022</span></li>
+          <li><span class="rows__name">B.S. Aerospace Engineering<small>Missouri University of Science and Technology</small></span><span class="rows__value">2025</span></li>
+        </ul>
+        <div class="btn-row"><a class="btn btn--primary" href="downloads/Hieu_Hoang_Resume.pdf">Download the resume</a></div>
+      </div>
+      <div class="frame frame--photo frame--fill span-6 start-7">
+        <img width="817" height="1225" class="frame__img" src="assets/images/portfolio/hieu-portrait.webp" srcset="assets/images/portfolio/hieu-portrait-720.webp 720w, assets/images/portfolio/hieu-portrait.webp 817w" sizes="(max-width: 639px) 720px, 817px" alt="Hieu Hoang in a teal blazer outdoors, adjusting his watch" style="object-position: 50% 30%" loading="lazy" data-source="client" data-subject="Hieu Hoang">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing g2m" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Email Hieu about an AI role</h2>
+        <p>Ho Chi Minh City, Vietnam. GitHub, LinkedIn and the resume are below.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="mailto:hieuhoang1910@outlook.com">Email Hieu<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Hieu Hoang</a>
+          <p class="footer__lede">AI engineer in Ho Chi Minh City.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Projects</h3><ul><li><a href="#projects">ATLAS</a></li><li><a href="#projects">SLM checker</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Agents</h3><ul><li><a href="#agents">ESA agents</a></li><li><a href="#agents">Odoo MCP</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Engineering</h3><ul><li><a href="#cubesat">M3 CubeSat</a></li><li><a href="#coldplate">Cold plate</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Profiles</h3><ul><li><a href="https://github.com/hieuhoang1910">GitHub</a></li><li><a href="https://www.linkedin.com/in/hieu-hoang-8b195224a/">LinkedIn</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Hieu Hoang</span>
+        <div class="socials"></div>
+        <details class="credits"><summary>M-SAT photographs via msat.mst.edu and Missouri S&amp;T News. Product names and logos are trademarks of their owners.</summary><p>The circuit board and team photographs by Joseph Nguyen for Missouri S&amp;T News; the CubeSat structure and thruster photographs from the M-SAT structures and propulsion pages. Tool logos from the SVG Logos set (CC0).</p></details>
+      </div>
+    </div>
+  </div>
+</footer>
+<script type="module" src="assets/kit/system.js"></script>
+<script type="module" src="assets/kit/motion/motion.js"></script>
+<script type="module" src="assets/kit/layout/layout.js"></script>
+<script type="module" src="assets/kit/diagrams/mount.js"></script>
+</body>
 </html>
