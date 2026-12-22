@@ -62,6 +62,7 @@
   @media (max-width: 639px) {
     #projects .panel { --p-h: 450px; }
     .toolwall { grid-template-columns: minmax(0, 1fr); }
+    .toolwall li { padding: var(--s-5) 0; }
     #coldplate .frame { height: auto; aspect-ratio: 5 / 6; }
     #coldplate .frame > img { object-position: 0 0; }
     main > #cubesat[data-moment]:not(.is-live) { min-height: 200svh; }
@@ -99,7 +100,7 @@
               <p class="t-label">AI systems</p>
               <a href="#projects">ATLAS pipeline<span>Ranks leads with a local LLM</span></a>
               <a href="#projects">SLM checker<span>Print checks for AI agents</span></a>
-              <a href="#agents">ESA news agents<span>Buying signals from the news</span></a>
+              <a href="#agents">Early Signal Algorithm<span>Buying signals from the news</span></a>
             </div>
             <div class="menu-col span-3">
               <p class="t-label">Engineering</p>
@@ -159,7 +160,7 @@
           <h3 class="t-card">ATLAS lead scoring on Qwen3-14B</h3>
           <p>ATLAS gathers companies from two directories and Brave Search, removes duplicates and scores each A to D with Qwen3-14B on Ollama.</p>
           <div class="panel" data-visual>
-            <div class="dg" data-diagram data-dg-still><script type="application/json">{"layout":"fanin","alt":"Trade show exhibitors, industry members, Brave Search results and news agents flow into a local Qwen3-14B scorer, then to human review.","sources":[{"label":"Exhibitors","icon":"ui:building-2","sub":"Trade show"},{"label":"Members","icon":"ui:factory","sub":"Industry body"},{"label":"Brave Search","icon":"brave","sub":"Web"},{"label":"ESA agents","icon":"claude-code","sub":"News"}],"target":{"label":"Qwen3-14B","icon":"ollama"},"then":{"label":"Human review","icon":"ui:user-check","meta":"FORGE"}}</script></div>
+            <div class="dg" data-diagram data-dg-still><script type="application/json">{"layout":"fanin","alt":"Trade show exhibitors, industry members, Brave Search results and news agents flow into a local Qwen3-14B scorer, then to human review.","sources":[{"label":"Exhibitors","icon":"ui:building-2","sub":"Trade show"},{"label":"Members","icon":"ui:factory","sub":"Industry body"},{"label":"Brave Search","icon":"brave","sub":"Web"},{"label":"Early Signal Algorithm","icon":"claude-code","sub":"News agents"}],"target":{"label":"Qwen3-14B","icon":"ollama"},"then":{"label":"Human review","icon":"ui:user-check","meta":"FORGE"}}</script></div>
           </div>
         </article>
         <article class="card card--row card--open span-6 m-nolift">
@@ -181,9 +182,8 @@
           <p>Claude Code runs the research steps. Scoring stays on a local model.</p>
         </div>
         <ul class="rows">
-          <li><span class="rows__name">ESA news agents<small>Claude Code agents read the news for buying signals. Code checks each quote against its page.</small></span></li>
+          <li><span class="rows__name">Early Signal Algorithm<small>Claude Code agents read public news for buying signals. Code checks each quote against its source.</small></span></li>
           <li><span class="rows__name">ATLAS FORGE<small>A FastAPI and SQLite app where reviewers rate leads before they see the model's tier.</small></span></li>
-          <li><span class="rows__name">Odoo MCP server<small>Lets agents read and update ERP records. Deletes and email are blocked in code.</small></span></li>
           <li><span class="rows__name">Sales Academy<small>A bilingual training app on Cloudflare Workers with a live team quiz.</small></span></li>
         </ul>
       </div>
@@ -282,7 +282,7 @@
           <p class="footer__lede">AI engineer in Ho Chi Minh City.</p>
         </div>
         <div class="span-2 footer__col"><h3>Projects</h3><ul><li><a href="#projects">ATLAS</a></li><li><a href="#projects">SLM checker</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Agents</h3><ul><li><a href="#agents">ESA agents</a></li><li><a href="#agents">Odoo MCP</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Agents</h3><ul><li><a href="#agents">Early Signal Algorithm</a></li><li><a href="#agents">ATLAS FORGE</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Engineering</h3><ul><li><a href="#cubesat">M3 CubeSat</a></li><li><a href="#coldplate">Cold plate</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Profiles</h3><ul><li><a href="https://github.com/hieuhoang1910">GitHub</a></li><li><a href="https://www.linkedin.com/in/hieu-hoang-8b195224a/">LinkedIn</a></li></ul></div>
       </div>

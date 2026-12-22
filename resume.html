@@ -28,32 +28,32 @@
 <body>
 
 <h1>Hieu Hoang</h1>
-<p class="headline">AI Engineer | LLM Applications | Agentic Workflows | MCP Tool Integration</p>
+<p class="headline">AI Engineer | LLM Applications | Agentic Workflows | MCP Integration</p>
 <p class="contact">Ho Chi Minh City, Vietnam | +84 86 550 8438 | hieuhoang1910@outlook.com<br>
 linkedin.com/in/hieu-hoang-8b195224a | github.com/hieuhoang1910 | hieuhoang1910.github.io</p>
 
 <h2>Summary</h2>
-<p>AI engineer with a B.S. in Aerospace Engineering who builds production LLM systems for real business workflows.
-Owns ATLAS, a local LLM lead-intelligence pipeline (Qwen3-14B on Ollama) with a FastAPI review app, blind
-human evaluation, and per-run provenance, used by the sales team to review AI-scored leads. Builds agentic research workflows
-with Claude Code sub-agents and code-verified citations, and Model Context Protocol (MCP) servers that connect AI
-agents to an ERP system and to an engineering analysis tool. Strong in Python, TypeScript/Node.js, evaluation
-design, and human-in-the-loop guardrails, with an engineering background in thermal-fluid modeling, C++ embedded
-systems, and experimental data analysis.</p>
+<p>AI engineer with a B.S. in Aerospace Engineering and practical experience building large language model (LLM)
+applications for business operations. At Vinnotek, leads the development of ATLAS, a lead-intelligence pipeline that
+scores companies with a locally hosted LLM and routes the results to a human review application. Develops agentic
+research workflows with Claude Code and Model Context Protocol (MCP) integrations for engineering software. Proficient
+in Python and TypeScript, with a background in thermal-fluid modeling, embedded C++ programming, and experimental data
+analysis.</p>
 
 <h2>Technical Skills</h2>
 <div class="skills">
-<p><b>LLM and Agents:</b> LLM application development, local inference (Ollama, Qwen3-14B), prompt and rubric design,
-structured JSON output, LLM evaluation (blind holdout, human labels, calibration), human-in-the-loop review,
-agentic workflows, Claude Code (sub-agents, skills), OpenAI Codex, Model Context Protocol (MCP) servers,
-web search APIs (Brave Search), grounding and citation checks, entity resolution and deduplication.</p>
-<p><b>Programming:</b> Python, TypeScript, JavaScript (Node.js), PowerShell, SQL (SQLite), C++, C, MATLAB.</p>
-<p><b>Backend, Web and Data:</b> FastAPI, Uvicorn, REST APIs, SQLite, httpx, React, Three.js, HTML/CSS, Cloudflare
-Workers, Durable Objects, WebSockets, JSON data pipelines, Excel reporting, NumPy, pandas, Matplotlib.</p>
-<p><b>Engineering Practice:</b> Git, GitHub (branches, pull requests), uv, pytest, data provenance and versioning,
-automated backups, CLI tooling, headless browser automation, technical documentation.</p>
-<p><b>Domain:</b> additive manufacturing (metal LPBF, polymer FFF), DfAM, Materialise Magics and Mimics,
-thermal-fluid analysis, SolidWorks, AutoCAD, Fusion 360.</p>
+<p><b>AI and LLM Systems:</b> LLM application development, local model deployment (Ollama, Qwen3), prompt and scoring
+rubric design, structured output, LLM evaluation against human-labeled data, human-in-the-loop review, agentic
+workflows (Claude Code, OpenAI Codex), Model Context Protocol (MCP) servers, web search APIs, source verification,
+entity resolution and deduplication.</p>
+<p><b>Programming Languages:</b> Python, TypeScript, JavaScript (Node.js), PowerShell, SQL, C++, C, MATLAB.</p>
+<p><b>Frameworks and Platforms:</b> FastAPI, React, Three.js, SQLite, REST APIs, WebSockets, Cloudflare Workers and
+Durable Objects, NumPy, pandas, Matplotlib.</p>
+<p><b>Development Practices:</b> Git and GitHub, pytest, uv, data versioning and provenance, automated backups,
+headless browser automation, technical documentation.</p>
+<p><b>Engineering:</b> Metal laser powder bed fusion (LPBF) and polymer FFF additive manufacturing, design for
+additive manufacturing (DfAM), Materialise Magics and Mimics, thermal-fluid analysis, SolidWorks, AutoCAD,
+Fusion 360.</p>
 </div>
 
 <h2>Professional Experience</h2>
@@ -61,60 +61,55 @@ thermal-fluid analysis, SolidWorks, AutoCAD, Fusion 360.</p>
 <p class="role">Application Engineer | Vinnotek Innovative Technologies JSC</p>
 <p class="meta">Ho Chi Minh City, Vietnam | Apr 2026 - Present</p>
 <ul>
-  <li><b>ATLAS lead-intelligence pipeline (project owner):</b> Built a one-command pipeline that collects companies
-      from two industry directories and the Brave Search API, freezes the source evidence, deduplicates across
-      sources, resolves official websites with Brave plus a local LLM, enriches company fields, scores each
-      company A/B/C/D with qwen3:14b on Ollama, validates the output, and stages it for human review.</li>
-  <li>Designed rulebook-driven LLM scoring: sales staff tune ICP weights and tier thresholds in an Excel template that
-      the scorer reads, with no code change. Several ICP rulebooks run side by side, each with its own versioned scorer.</li>
-  <li>Made every run reproducible: each run gets its own database profile that records the prompt version, rulebook
-      hash, model digest, fixed seed, and counts, so scores from different models or rulebooks are never mixed.</li>
-  <li>Designed a blind evaluation of scorer versions against independent sales-reviewer labels. Traced the older
-      version's errors to an evidence-sufficiency gap in the scoring weights rather than the model, and closed it with
-      a single, measured parameter change.</li>
-  <li><b>ATLAS FORGE review app:</b> Built a FastAPI + SQLite web app where named reviewers rate AI-scored leads.
-      It has role-based accounts, blind review batches that hide model tiers until a batch closes, a queue for
-      ambiguous duplicates, verified rolling backups, and data export. It runs on a team workstation and starts on boot.</li>
-  <li>Enforced human-in-the-loop guardrails: the pipeline never overwrites reviewed values, never contacts a company,
-      and never writes to the CRM. Only leads a human rates A or B move on to sales.</li>
-  <li><b>ESA (Early Signal Algorithm):</b> Built an agentic research workflow in which Claude Code agents read public
-      news, judge buying signals, and build evidence-backed reasoning maps. Code checks every quoted fact against
-      the fetched page. Added a search budget layer, a signal index, and a backtest tool, and set acceptance gates
-      with negative controls. ESA output now feeds the ATLAS pipeline as its first input.</li>
-  <li><b>Odoo MCP server:</b> Wrote a Python MCP server (mcp SDK, httpx) that lets AI agents search, read, create,
-      and update ERP records. Deletes, link removal, and email sending are blocked in code, and a read-only switch is
-      available. Wrote the agent playbook (a Claude Code skill) for project-status updates.</li>
-  <li><b>SLM Printability Checker:</b> Co-developed with my manager a browser-based LPBF printability tool (STEP/STL
-      import, layer slicing, DfAM checks) that AI agents drive through 36 MCP tools. Built its HTML report with fix guidance, fixed large-file loading in
-      headless Edge, and added an asynchronous pending/wait pattern to work around a 60-second MCP call limit
-      (tested on a 2.4-million-triangle part).</li>
-  <li><b>Sales Academy training app:</b> Built a bilingual (English/Vietnamese) training platform on Cloudflare Workers
-      with a real-time multiplayer quiz on Durable Objects, a bilingual question bank, presentation decks with PDF export,
-      and an admin editor. Ran parallel LLM reviewer agents under one
-      style guide to check every localization edit.</li>
-  <li>Built a copper cold-plate design workflow for RTX 4090 and RTX 5090 GPUs: Python thermal solvers and a React/TypeScript/Three.js
-      review app for candidate comparison, junction-to-coolant KPIs, manufacturability screening, and report export.</li>
-  <li>Turn B2B customer requirements into additive-manufacturing proposals. Install and support Nikon SLM and
-      Raise3D systems, and train customer operators.</li>
+  <li>Led the design and development of ATLAS, a lead-intelligence pipeline that collects company data from industry
+      directories and the Brave Search API, removes duplicate records, identifies official websites, and assigns each
+      company an A-to-D priority tier using a locally hosted Qwen3-14B model.</li>
+  <li>Implemented a rulebook-based scoring method that allows the sales team to adjust customer-profile weights and
+      tier thresholds through an Excel template, without changes to the code.</li>
+  <li>Established reproducible scoring runs by recording the prompt version, rulebook, model version, and random seed
+      of each run in a dedicated database.</li>
+  <li>Conducted a blind evaluation of scoring versions against independent assessments by sales reviewers, identified
+      the cause of misclassified leads in the scoring weights, and corrected it with a targeted parameter adjustment.</li>
+  <li>Developed ATLAS FORGE, a FastAPI and SQLite web application in which reviewers assess AI-scored leads, with
+      role-based access, blind review batches, a duplicate-resolution queue, automated backups, and data export.</li>
+  <li>Defined human-in-the-loop controls that prevent the system from overwriting reviewed data, contacting companies,
+      or modifying the CRM; only leads approved by a reviewer are passed to the sales team.</li>
+  <li>Developed the Early Signal Algorithm, an agentic research workflow in which Claude Code agents review public
+      news, assess buying signals, and document the supporting evidence. Implemented automated verification of quoted
+      facts against their sources, a search budget, a signal index, and a backtesting tool. Its output is the first
+      input to ATLAS.</li>
+  <li>Co-developed with my manager the SLM Printability Checker, a browser-based tool that evaluates parts for metal
+      laser powder bed fusion (STEP and STL import, layer slicing, and DfAM checks) and provides 36 MCP tools to AI
+      agents. Contributed an HTML report with corrective guidance, improved the loading of large files, and resolved a
+      60-second MCP time limit with an asynchronous request pattern, validated on a 2.4-million-triangle part.</li>
+  <li>Developed a bilingual (English and Vietnamese) sales training platform on Cloudflare Workers, including a
+      real-time multiplayer quiz built on Durable Objects, a question bank, presentation decks with PDF export, and an
+      administrative editor.</li>
+  <li>Developed a design workflow for copper cold plates for NVIDIA RTX 4090 and RTX 5090 GPUs, combining Python
+      thermal solvers with a React, TypeScript, and Three.js application for comparing candidate designs,
+      junction-to-coolant performance, and manufacturability.</li>
+  <li>Prepared additive-manufacturing proposals from customer requirements, installed and supported Nikon SLM and
+      Raise3D systems, and trained customer operators.</li>
 </ul>
 
 <p class="role">Propulsion Team Lead and Systems Member | Missouri S&amp;T Satellite Research Team (M-SAT)</p>
 <p class="meta">Rolla, MO, USA | Aug 2023 - May 2025</p>
 <ul>
-  <li>Worked on propulsion, command and data handling, and mechanical integration for the NASA-backed M3 3U CubeSat,
-      launched on a SpaceX Falcon 9 in March 2024 through NASA's CubeSat Launch Initiative.</li>
-  <li>Programmed and tested flight-computer and power boards in C++ and integrated Iridium satellite communications.</li>
-  <li>Built repeatable data-reduction workflows for Arduino-controlled thruster vacuum tests (18.76 mN baseline) and
-      found the causes of poor multi-thruster scaling.</li>
-  <li>Led a resistojet upgrade using Python thermal-fluid models for heating, convection, conduction, and heater-wire
-      sizing (35.64 W heater power).</li>
+  <li>Contributed to the propulsion, command and data handling, and mechanical integration subsystems of the M3 3U
+      CubeSat, launched aboard a SpaceX Falcon 9 in March 2024 through NASA's CubeSat Launch Initiative.</li>
+  <li>Programmed and tested the flight computer and power boards in C++ and integrated the Iridium satellite
+      communication system.</li>
+  <li>Developed repeatable data-reduction procedures for Arduino-controlled thruster vacuum tests (18.76 mN baseline
+      thrust) and identified the causes of reduced performance in multi-thruster configurations.</li>
+  <li>Led a resistojet upgrade, using Python thermal-fluid models of heating, convection, and conduction to size the
+      heater wire for 35.6 W of heater power.</li>
 </ul>
 
 <p class="role">CNC Laser Technician | CR Metals Inc.</p>
 <p class="meta">St. Louis, MO, USA | Jun 2021 - Jun 2022</p>
 <ul>
-  <li>Read engineering drawings and AutoCAD layouts, ran Amada CNC laser systems, and improved nesting and cutting
-      sequences for material use and cycle time.</li>
+  <li>Interpreted engineering drawings and AutoCAD layouts, operated Amada CNC laser systems, and optimized nesting and
+      cutting sequences to improve material utilization and cycle time.</li>
 </ul>
 
 <h2>Education</h2>
@@ -124,14 +119,14 @@ Heat Transfer, Thermodynamics, Propulsion, Compressible Flow.</p>
 <p><b>John Wood Community College</b> | A.S. Engineering | 2021 | Co-founder, Engineering Club</p>
 
 <h2>Additional Projects</h2>
-<p class="proj"><b>Probabilistic Design and Optimization:</b> factorial design, regression, response surface
+<p class="proj"><b>Probabilistic Design and Optimization:</b> Applied factorial design, regression, response surface
 methodology, Monte Carlo simulation, confidence intervals, and KKT-based optimization.</p>
-<p class="proj"><b>Aerospace Data Analysis (Python, MATLAB):</b> processed shock-tube, turbojet, wind-tunnel, and
-modal-test data with calibration, smoothing, physics-based transforms, and measurement-quality checks
+<p class="proj"><b>Aerospace Data Analysis (Python, MATLAB):</b> Processed shock-tube, turbojet, wind-tunnel, and
+modal-test data, including calibration, smoothing, physics-based transformations, and measurement-quality checks
 (<span style="white-space:nowrap">github.com/hieuhoang1910/my-codes</span>).</p>
 
 <h2>Languages</h2>
-<p>English (fluent; studied and graduated in the United States), Vietnamese (native)</p>
+<p>English (fluent; completed undergraduate studies in the United States), Vietnamese (native)</p>
 
 </body>
 </html>
