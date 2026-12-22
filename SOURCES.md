@@ -61,3 +61,13 @@ The July 2026 files listed above now live in `archive/site-v1-2026-07/` (local o
 - Facts: the AI automation project files in `C:\Vinnotek\2. Projects\01 Active Projects\AI automation\`, the
   `Odoo connector` README, the NikonSLM Tool handover notes, the cold plate project notes, and the public M-SAT pages above.
 - Design system: the tasteskill 2.5 kit (layout, motion, the pinned-chapters moment and the diagram card).
+
+## Changes on 2026-12-22
+
+- `assets/images/portfolio/slm-checker-740.webp` was taken off the site when Hieu asked for the SLM Printability
+  Checker to be left out; the file is kept locally in `archive/site-v3-removed/`.
+- `assets/fonts/resume-serif-*.ttf`: Latin Modern Roman 10 by B. Jackowski and J. M. Nowacki (GUST e-foundry),
+  downloaded from CTAN (`fonts/lm/fonts/opentype/public/lm/`), outlines converted from CFF to TrueType with fontTools
+  and renamed "Resume Serif", as the GUST Font License requests for derived fonts. The original copyright notice is
+  kept in the font files. Licence: GUST Font License (based on the LaTeX Project Public License).
+

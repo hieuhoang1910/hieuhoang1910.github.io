@@ -5,3 +5,6 @@ artifacts/
 
 # Old site versions, V2 concept and old resumes, kept locally only
 archive/
+
+# Loose resume copies for Hieu (the published PDF is downloads/Hieu_Hoang_Resume.pdf)
+/Hieu_Hoang_Resume*.pdf

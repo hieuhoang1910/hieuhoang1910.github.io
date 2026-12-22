@@ -7,28 +7,34 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
-  @page { size: Letter; margin: 0.55in 0.6in; }
+  @font-face { font-family: "Resume Serif"; src: url("assets/fonts/resume-serif-regular.ttf") format("truetype"); font-weight: normal; font-style: normal; }
+  @font-face { font-family: "Resume Serif"; src: url("assets/fonts/resume-serif-bold.ttf") format("truetype"); font-weight: bold; font-style: normal; }
+  @font-face { font-family: "Resume Serif"; src: url("assets/fonts/resume-serif-italic.ttf") format("truetype"); font-weight: normal; font-style: italic; }
+  @page { size: Letter; margin: 0.5in 0.55in; }
   * { box-sizing: border-box; }
-  body { font-family: Arial, Helvetica, sans-serif; font-size: 10pt; line-height: 1.32; color: #111; margin: 0; }
-  h1 { font-size: 20pt; margin: 0 0 2px; text-align: center; letter-spacing: 0.3px; }
-  .headline { text-align: center; font-size: 10.5pt; font-weight: bold; margin: 0 0 3px; }
-  .contact { text-align: center; font-size: 9.5pt; margin: 0 0 6px; }
-  h2 { font-size: 10.5pt; text-transform: uppercase; letter-spacing: 0.6px; border-bottom: 1px solid #333;
-       margin: 10px 0 4px; padding-bottom: 1px; break-after: avoid; }
-  p { margin: 0 0 4px; }
-  .role { margin: 6px 0 1px; font-weight: bold; break-after: avoid; }
-  .meta { margin: 0 0 2px; font-style: italic; break-after: avoid; }
-  ul { margin: 1px 0 4px; padding-left: 16px; }
-  li { margin: 0 0 2px; }
-  .proj { margin: 0 0 3px; }
+  body { font-family: "Resume Serif", "Latin Modern Roman", "CMU Serif", Cambria, Georgia, serif; font-size: 10pt;
+         line-height: 1.25; color: #000; margin: 0; font-variant-ligatures: none; font-feature-settings: "liga" 0, "clig" 0; }
+  h1 { font-size: 22pt; font-weight: bold; text-align: center; margin: 0; line-height: 1.15; }
+  .headline { text-align: center; margin: 1px 0 0; }
+  .contact { text-align: center; margin: 1px 0 0; }
+  h2 { font-size: 11pt; font-weight: bold; text-transform: uppercase; letter-spacing: 0.2px; color: #1f3864;
+       border-bottom: 0.75pt solid #1f3864; margin: 11px 0 5px; padding-bottom: 2px; break-after: avoid; }
+  p { margin: 0 0 3px; }
+  .entry { margin: 0 0 5px; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; break-after: avoid; }
+  .row > :last-child { white-space: nowrap; text-align: right; }
+  .row.three > :nth-child(2) { flex: 1; text-align: center; }
+  .sub { margin: 3px 0 0; font-style: italic; break-after: avoid; }
+  ul { margin: 3px 0 0; padding: 0; list-style: none; }
+  li { margin: 0 0 2px; padding-left: 13px; text-indent: -13px; }
+  li::before { content: "\2022"; display: inline-block; width: 13px; text-indent: 0; }
   .skills p { margin: 0 0 2px; }
-  .page-break { break-before: page; }
 </style>
 </head>
 <body>
 
 <h1>Hieu Hoang</h1>
-<p class="headline">AI Engineer | LLM Applications | Agentic Workflows | MCP Integration</p>
+<p class="headline">AI Engineer | LLM Applications | Agentic Workflows | Human-in-the-Loop Systems</p>
 <p class="contact">Ho Chi Minh City, Vietnam | +84 86 550 8438 | hieuhoang1910@outlook.com<br>
 linkedin.com/in/hieu-hoang-8b195224a | github.com/hieuhoang1910 | hieuhoang1910.github.io</p>
 
@@ -36,11 +42,98 @@ linkedin.com/in/hieu-hoang-8b195224a | github.com/hieuhoang1910 | hieuhoang1910.
 <p>AI engineer with a B.S. in Aerospace Engineering and practical experience building large language model (LLM)
 applications for business operations. At Vinnotek, leads the development of ATLAS, a lead-intelligence pipeline that
 scores companies with a locally hosted LLM and routes the results to a human review application. Develops agentic
-research workflows with Claude Code and Model Context Protocol (MCP) integrations for engineering software. Proficient
-in Python and TypeScript, with a background in thermal-fluid modeling, embedded C++ programming, and experimental data
-analysis.</p>
+research workflows with Claude Code in which every quoted fact is checked against its source. Proficient in Python and
+TypeScript, with a background in thermal-fluid modeling, embedded C++ programming, and experimental data analysis.</p>
 
-<h2>Technical Skills</h2>
+<h2>Education</h2>
+<div class="entry">
+  <div class="row"><b>Missouri University of Science and Technology</b><span>Rolla, MO</span></div>
+  <div class="row"><i>Bachelor of Science in Aerospace Engineering</i><span>May 2025</span></div>
+  <p>GPA: 3.15/4.00</p>
+  <p>Relevant Courses: C++ Programming, Probabilistic Engineering Design, Optimization, Experimental Methods, Heat
+  Transfer, Thermodynamics, Propulsion Systems, Compressible Flow</p>
+</div>
+<div class="entry">
+  <div class="row"><b>John Wood Community College</b><span>Quincy, IL</span></div>
+  <div class="row"><i>Associate of Science in Engineering</i><span>2021</span></div>
+  <p>Co-founder, Engineering Club</p>
+</div>
+
+<h2>Experience</h2>
+<div class="entry">
+  <div class="row"><b>Vinnotek Innovative Technologies JSC</b><span>Ho Chi Minh City, Vietnam</span></div>
+  <div class="row"><i>Application Engineer</i><span>Apr 2026 &ndash; Present</span></div>
+  <ul>
+    <li>Led the design and development of ATLAS, a lead-intelligence pipeline that collects company data from industry
+        directories and the Brave Search API, removes duplicate records, identifies official websites, and assigns each
+        company an A-to-D priority tier using a locally hosted Qwen3-14B model.</li>
+    <li>Implemented a rulebook-based scoring method that allows the sales team to adjust customer-profile weights and
+        tier thresholds through an Excel template, without changes to the code.</li>
+    <li>Established reproducible scoring runs by recording the prompt version, rulebook, model version, and random seed
+        of each run in a dedicated database.</li>
+    <li>Conducted a blind evaluation of scoring versions against independent assessments by sales reviewers, identified
+        the cause of misclassified leads in the scoring weights, and corrected it with a targeted parameter
+        adjustment.</li>
+    <li>Developed ATLAS FORGE, a FastAPI and SQLite web application in which reviewers assess AI-scored leads, with
+        role-based access, blind review batches, a duplicate-resolution queue, automated backups, and data export.</li>
+    <li>Defined human-in-the-loop controls that prevent the system from overwriting reviewed data, contacting
+        companies, or modifying the CRM; only leads approved by a reviewer are passed to the sales team.</li>
+    <li>Developed the Early Signal Algorithm, an agentic research workflow in which Claude Code agents review public
+        news, assess buying signals, and document the supporting evidence. Implemented automated verification of quoted
+        facts against their sources, a search budget, a signal index, and a backtesting tool. Its output is the first
+        input to ATLAS.</li>
+    <li>Developed a bilingual (English and Vietnamese) sales training platform on Cloudflare Workers, including a
+        real-time multiplayer quiz built on Durable Objects, a question bank, presentation decks with PDF export, and an
+        administrative editor.</li>
+    <li>Developed a design workflow for copper cold plates for NVIDIA RTX 4090 and RTX 5090 GPUs, combining Python
+        thermal solvers with a React, TypeScript, and Three.js application for comparing candidate designs,
+        junction-to-coolant performance, and manufacturability.</li>
+    <li>Prepared additive-manufacturing proposals from customer requirements, installed and supported Nikon SLM and
+        Raise3D systems, and trained customer operators.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><b>Missouri S&amp;T Satellite Research Team (M-SAT)</b><span>Rolla, MO</span></div>
+  <div class="row"><i>Propulsion Team Lead and Systems Member</i><span>Aug 2023 &ndash; May 2025</span></div>
+  <ul>
+    <li>Contributed to the propulsion, command and data handling, and mechanical integration subsystems of the M3 3U
+        CubeSat, launched aboard a SpaceX Falcon 9 in March 2024 through NASA's CubeSat Launch Initiative.</li>
+    <li>Programmed and tested the flight computer and power boards in C++ and integrated the Iridium satellite
+        communication system.</li>
+    <li>Developed repeatable data-reduction procedures for Arduino-controlled thruster vacuum tests (18.76 mN baseline
+        thrust) and identified the causes of reduced performance in multi-thruster configurations.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><b>CR Metals Inc.</b><span>St. Louis, MO</span></div>
+  <div class="row"><i>CNC Laser Technician</i><span>Jun 2021 &ndash; Jun 2022</span></div>
+  <ul>
+    <li>Interpreted engineering drawings and AutoCAD layouts, operated Amada CNC laser systems, and optimized nesting
+        and cutting sequences to improve material utilization and cycle time.</li>
+  </ul>
+</div>
+
+<h2>Projects</h2>
+<div class="entry">
+  <div class="row three"><b>Resistojet Thruster Capstone Project</b><span>Missouri S&amp;T</span><span>2024 &ndash; 2025</span></div>
+  <div class="row"><i>Team Lead &ndash; Thermal and Structural Design</i><span></span></div>
+  <ul>
+    <li>Led the resistojet upgrade of an R134a cold-gas thruster, using Python thermal-fluid models of heating,
+        convection, and conduction to size the heater wire for 35.6 W of heater power.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><b>Academic Data and Optimization Projects</b><span>Missouri S&amp;T</span></div>
+  <ul>
+    <li>Applied factorial design, regression, response surface methodology, Monte Carlo simulation, confidence
+        intervals, and KKT-based optimization.</li>
+    <li>Processed shock-tube, turbojet, wind-tunnel, and modal-test data in Python and MATLAB, including calibration,
+        smoothing, physics-based transformations, and measurement-quality checks
+        (<span style="white-space:nowrap">github.com/hieuhoang1910/my-codes</span>).</li>
+  </ul>
+</div>
+
+<h2>Skills</h2>
 <div class="skills">
 <p><b>AI and LLM Systems:</b> LLM application development, local model deployment (Ollama, Qwen3), prompt and scoring
 rubric design, structured output, LLM evaluation against human-labeled data, human-in-the-loop review, agentic
@@ -54,79 +147,8 @@ headless browser automation, technical documentation.</p>
 <p><b>Engineering:</b> Metal laser powder bed fusion (LPBF) and polymer FFF additive manufacturing, design for
 additive manufacturing (DfAM), Materialise Magics and Mimics, thermal-fluid analysis, SolidWorks, AutoCAD,
 Fusion 360.</p>
+<p><b>Languages:</b> English (fluent; completed undergraduate studies in the United States), Vietnamese (native).</p>
 </div>
-
-<h2>Professional Experience</h2>
-
-<p class="role">Application Engineer | Vinnotek Innovative Technologies JSC</p>
-<p class="meta">Ho Chi Minh City, Vietnam | Apr 2026 - Present</p>
-<ul>
-  <li>Led the design and development of ATLAS, a lead-intelligence pipeline that collects company data from industry
-      directories and the Brave Search API, removes duplicate records, identifies official websites, and assigns each
-      company an A-to-D priority tier using a locally hosted Qwen3-14B model.</li>
-  <li>Implemented a rulebook-based scoring method that allows the sales team to adjust customer-profile weights and
-      tier thresholds through an Excel template, without changes to the code.</li>
-  <li>Established reproducible scoring runs by recording the prompt version, rulebook, model version, and random seed
-      of each run in a dedicated database.</li>
-  <li>Conducted a blind evaluation of scoring versions against independent assessments by sales reviewers, identified
-      the cause of misclassified leads in the scoring weights, and corrected it with a targeted parameter adjustment.</li>
-  <li>Developed ATLAS FORGE, a FastAPI and SQLite web application in which reviewers assess AI-scored leads, with
-      role-based access, blind review batches, a duplicate-resolution queue, automated backups, and data export.</li>
-  <li>Defined human-in-the-loop controls that prevent the system from overwriting reviewed data, contacting companies,
-      or modifying the CRM; only leads approved by a reviewer are passed to the sales team.</li>
-  <li>Developed the Early Signal Algorithm, an agentic research workflow in which Claude Code agents review public
-      news, assess buying signals, and document the supporting evidence. Implemented automated verification of quoted
-      facts against their sources, a search budget, a signal index, and a backtesting tool. Its output is the first
-      input to ATLAS.</li>
-  <li>Co-developed with my manager the SLM Printability Checker, a browser-based tool that evaluates parts for metal
-      laser powder bed fusion (STEP and STL import, layer slicing, and DfAM checks) and provides 36 MCP tools to AI
-      agents. Contributed an HTML report with corrective guidance, improved the loading of large files, and resolved a
-      60-second MCP time limit with an asynchronous request pattern, validated on a 2.4-million-triangle part.</li>
-  <li>Developed a bilingual (English and Vietnamese) sales training platform on Cloudflare Workers, including a
-      real-time multiplayer quiz built on Durable Objects, a question bank, presentation decks with PDF export, and an
-      administrative editor.</li>
-  <li>Developed a design workflow for copper cold plates for NVIDIA RTX 4090 and RTX 5090 GPUs, combining Python
-      thermal solvers with a React, TypeScript, and Three.js application for comparing candidate designs,
-      junction-to-coolant performance, and manufacturability.</li>
-  <li>Prepared additive-manufacturing proposals from customer requirements, installed and supported Nikon SLM and
-      Raise3D systems, and trained customer operators.</li>
-</ul>
-
-<p class="role">Propulsion Team Lead and Systems Member | Missouri S&amp;T Satellite Research Team (M-SAT)</p>
-<p class="meta">Rolla, MO, USA | Aug 2023 - May 2025</p>
-<ul>
-  <li>Contributed to the propulsion, command and data handling, and mechanical integration subsystems of the M3 3U
-      CubeSat, launched aboard a SpaceX Falcon 9 in March 2024 through NASA's CubeSat Launch Initiative.</li>
-  <li>Programmed and tested the flight computer and power boards in C++ and integrated the Iridium satellite
-      communication system.</li>
-  <li>Developed repeatable data-reduction procedures for Arduino-controlled thruster vacuum tests (18.76 mN baseline
-      thrust) and identified the causes of reduced performance in multi-thruster configurations.</li>
-  <li>Led a resistojet upgrade, using Python thermal-fluid models of heating, convection, and conduction to size the
-      heater wire for 35.6 W of heater power.</li>
-</ul>
-
-<p class="role">CNC Laser Technician | CR Metals Inc.</p>
-<p class="meta">St. Louis, MO, USA | Jun 2021 - Jun 2022</p>
-<ul>
-  <li>Interpreted engineering drawings and AutoCAD layouts, operated Amada CNC laser systems, and optimized nesting and
-      cutting sequences to improve material utilization and cycle time.</li>
-</ul>
-
-<h2>Education</h2>
-<p><b>Missouri University of Science and Technology</b> | B.S. Aerospace Engineering | May 2025 | GPA 3.15/4.00<br>
-Relevant coursework: C++ Programming, Probabilistic Engineering Design, Optimization, Experimental Methods,
-Heat Transfer, Thermodynamics, Propulsion, Compressible Flow.</p>
-<p><b>John Wood Community College</b> | A.S. Engineering | 2021 | Co-founder, Engineering Club</p>
-
-<h2>Additional Projects</h2>
-<p class="proj"><b>Probabilistic Design and Optimization:</b> Applied factorial design, regression, response surface
-methodology, Monte Carlo simulation, confidence intervals, and KKT-based optimization.</p>
-<p class="proj"><b>Aerospace Data Analysis (Python, MATLAB):</b> Processed shock-tube, turbojet, wind-tunnel, and
-modal-test data, including calibration, smoothing, physics-based transformations, and measurement-quality checks
-(<span style="white-space:nowrap">github.com/hieuhoang1910/my-codes</span>).</p>
-
-<h2>Languages</h2>
-<p>English (fluent; completed undergraduate studies in the United States), Vietnamese (native)</p>
 
 </body>
 </html>

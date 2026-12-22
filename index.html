@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Hieu Hoang: AI engineer in Ho Chi Minh City</title>
-<meta name="description" content="Hieu Hoang builds local LLM pipelines, MCP servers and review apps at Vinnotek, after flight hardware work on NASA's M3 CubeSat.">
+<meta name="description" content="Hieu Hoang builds local LLM pipelines, research agents and review apps at Vinnotek, after flight hardware work on NASA's M3 CubeSat.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Hieu Hoang: AI engineer in Ho Chi Minh City">
-<meta property="og:description" content="Local LLM pipelines, MCP servers and review apps, with an aerospace engineering degree behind them.">
+<meta property="og:description" content="Local LLM pipelines, research agents and review apps, with an aerospace engineering degree behind them.">
 <meta property="og:image" content="https://hieuhoang1910.github.io/assets/share/portfolio-share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -61,8 +61,6 @@
   }
   @media (max-width: 639px) {
     #projects .panel { --p-h: 450px; }
-    .toolwall { grid-template-columns: minmax(0, 1fr); }
-    .toolwall li { padding: var(--s-5) 0; }
     #coldplate .frame { height: auto; aspect-ratio: 5 / 6; }
     #coldplate .frame > img { object-position: 0 0; }
     main > #cubesat[data-moment]:not(.is-live) { min-height: 200svh; }
@@ -81,7 +79,7 @@
      voice: technical-dry, first person; numbers from the vault and the public M-SAT pages only
      plan at 1440x900:
        hero      split: who and what, the outdoor portrait                       1 screen
-       projects  two open cards: ATLAS (still diagram), SLM checker (screenshot)  1 screen
+       projects  one open card: ATLAS (still diagram), full width              1 screen
        agents    dark band: rows of four tools beside real tool icons            1 screen
        cubesat   pinned-chapters: M3 boards, integration, thrusters (3 photos)   2 screens
        coldplate head row and the viewer screenshot across the wrap             1 screen
@@ -99,7 +97,7 @@
             <div class="menu-col span-3">
               <p class="t-label">AI systems</p>
               <a href="#projects">ATLAS pipeline<span>Ranks leads with a local LLM</span></a>
-              <a href="#projects">SLM checker<span>Print checks for AI agents</span></a>
+              <a href="#agents">ATLAS FORGE<span>Review app for AI-scored leads</span></a>
               <a href="#agents">Early Signal Algorithm<span>Buying signals from the news</span></a>
             </div>
             <div class="menu-col span-3">
@@ -136,7 +134,7 @@
       <div class="hero__text span-5">
         <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>Application Engineer at Vinnotek since April 2026</p>
         <h1 id="hero-h">AI engineer for LLM pipelines and agent tools</h1>
-        <p class="hero__lead">I build local LLM scoring pipelines, MCP servers and the review apps around them in Ho Chi Minh City. Before that, flight hardware for NASA's M3 CubeSat.</p>
+        <p class="hero__lead">I build local LLM scoring pipelines, research agents and the review apps around them in Ho Chi Minh City. Before that, flight hardware for NASA's M3 CubeSat.</p>
         <div class="btn-row"><a class="btn btn--primary" href="mailto:hieuhoang1910@outlook.com">Email Hieu<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#projects">See the projects</a></div>
       </div>
       <div class="hero__media span-6 start-7">
@@ -149,36 +147,29 @@
     </div></div>
   </section>
 
-  <section class="section" id="projects" style="--hm: 2" aria-labelledby="projects-h">
+  <section class="section" id="projects" aria-labelledby="projects-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="projects-h">AI systems I built at Vinnotek</h2>
-        <p>Both run on company machines, so lead data and customer CAD files stay in the building.</p>
+        <h2 id="projects-h">ATLAS, the lead pipeline I built at Vinnotek</h2>
+        <p>It runs on a company machine, so lead data stays in the building.</p>
       </div>
       <div class="grid">
-        <article class="card card--row card--open span-6 m-nolift">
-          <h3 class="t-card">ATLAS lead scoring on Qwen3-14B</h3>
+        <article class="card card--row card--open span-12 m-nolift">
+          <h3 class="t-card">Lead scoring on Qwen3-14B</h3>
           <p>ATLAS gathers companies from two directories and Brave Search, removes duplicates and scores each A to D with Qwen3-14B on Ollama.</p>
           <div class="panel" data-visual>
             <div class="dg" data-diagram data-dg-still><script type="application/json">{"layout":"fanin","alt":"Trade show exhibitors, industry members, Brave Search results and news agents flow into a local Qwen3-14B scorer, then to human review.","sources":[{"label":"Exhibitors","icon":"ui:building-2","sub":"Trade show"},{"label":"Members","icon":"ui:factory","sub":"Industry body"},{"label":"Brave Search","icon":"brave","sub":"Web"},{"label":"Early Signal Algorithm","icon":"claude-code","sub":"News agents"}],"target":{"label":"Qwen3-14B","icon":"ollama"},"then":{"label":"Human review","icon":"ui:user-check","meta":"FORGE"}}</script></div>
-          </div>
-        </article>
-        <article class="card card--row card--open span-6 m-nolift">
-          <h3 class="t-card">SLM checker for metal 3D printing</h3>
-          <p>Built with my manager: it slices a STEP file layer by layer and gives AI agents 36 MCP tools to run each check.</p>
-          <div class="panel frame">
-            <img width="740" height="462" src="assets/images/portfolio/slm-checker-740.webp" alt="The SLM Printability Checker showing a test part with thin walls, gaps and overhangs coloured, and a list of failed checks" loading="lazy" data-source="client" data-subject="SLM Printability Checker">
           </div>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="section ground-inverse" id="agents" style="--hm: 2" aria-labelledby="agents-h">
+  <section class="section ground-inverse" id="agents" aria-labelledby="agents-h">
     <div class="wrap grid grid--top">
       <div class="span-5">
         <div class="section-head">
-          <h2 id="agents-h">Agents, MCP servers and review apps</h2>
+          <h2 id="agents-h">Research agents and review apps</h2>
           <p>Claude Code runs the research steps. Scoring stays on a local model.</p>
         </div>
         <ul class="rows">
@@ -281,7 +272,7 @@
           <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Hieu Hoang</a>
           <p class="footer__lede">AI engineer in Ho Chi Minh City.</p>
         </div>
-        <div class="span-2 footer__col"><h3>Projects</h3><ul><li><a href="#projects">ATLAS</a></li><li><a href="#projects">SLM checker</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Projects</h3><ul><li><a href="#projects">ATLAS</a></li><li><a href="#agents">Sales Academy</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Agents</h3><ul><li><a href="#agents">Early Signal Algorithm</a></li><li><a href="#agents">ATLAS FORGE</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Engineering</h3><ul><li><a href="#cubesat">M3 CubeSat</a></li><li><a href="#coldplate">Cold plate</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Profiles</h3><ul><li><a href="https://github.com/hieuhoang1910">GitHub</a></li><li><a href="https://www.linkedin.com/in/hieu-hoang-8b195224a/">LinkedIn</a></li></ul></div>
